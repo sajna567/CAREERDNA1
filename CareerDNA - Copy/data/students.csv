@@ -1,0 +1,801 @@
+student_id,branch,cgpa,tenth_percentage,twelfth_percentage,backlogs,certifications_count,programming_languages_known,projects_count,internships_count,open_source_contributions,aptitude_score,coding_assessment_score,communication_score,interview_rating,hackathons_count,leadership_flag,placement_probability,readiness_status,target_role
+STU1000,ISE,6.79,86.3,74.8,2,3,3,0,2,1,53.2,77.5,71.3,7.4,1,0,45.3,Needs Training,Cloud/DevOps Engineer
+STU1001,CIVIL,7.92,90.6,72.2,3,0,2,2,1,1,49.1,68.0,77.0,8.5,1,1,31.1,Needs Training,QA Specialist
+STU1002,ECE,9.19,79.1,84.7,1,1,3,3,0,3,66.3,74.4,66.1,8.8,1,0,66.6,Near-Ready,Full-Stack Developer
+STU1003,ISE,8.71,75.3,76.4,2,3,5,2,1,1,72.6,69.6,86.5,6.3,0,1,61.1,Near-Ready,Data Analyst
+STU1004,CSE,8.93,73.6,72.2,1,3,5,2,1,1,35.6,63.9,82.4,7.7,1,0,66.6,Near-Ready,Cloud/DevOps Engineer
+STU1005,CSE,7.04,66.3,89.9,1,2,1,7,2,0,57.9,57.0,68.5,5.3,3,0,75.7,Ready,QA Specialist
+STU1006,CSE,6.61,98.4,90.8,0,3,5,2,1,0,60.2,38.5,67.0,5.8,0,1,37.7,Needs Training,Cloud/DevOps Engineer
+STU1007,MECH,7.39,73.2,72.6,1,2,4,5,1,0,60.7,72.5,74.6,8.6,0,1,65.2,Near-Ready,Full-Stack Developer
+STU1008,ECE,7.55,80.2,61.2,0,3,2,3,1,2,45.7,56.0,69.8,6.4,2,0,60.3,Near-Ready,Cloud/DevOps Engineer
+STU1009,ECE,8.48,79.8,87.1,2,1,2,3,0,1,60.3,30.3,52.9,6.7,1,0,30.5,Needs Training,QA Specialist
+STU1010,CSE,5.98,84.5,71.8,1,3,1,2,0,0,51.3,50.2,66.5,5.0,5,1,37.9,Needs Training,Cloud/DevOps Engineer
+STU1011,CIVIL,8.88,88.5,85.1,3,2,3,2,1,0,60.0,75.3,78.0,7.1,3,0,33.3,Needs Training,QA Specialist
+STU1012,MECH,7.36,88.9,60.3,0,4,5,2,0,0,39.2,25.5,85.8,7.6,0,0,33.5,Needs Training,Cloud/DevOps Engineer
+STU1013,CSE,7.12,77.3,86.0,0,3,1,5,0,0,60.1,41.5,81.5,7.6,2,0,60.9,Near-Ready,Cloud/DevOps Engineer
+STU1014,CSE,6.59,80.7,67.1,1,1,2,2,0,0,54.2,62.5,74.0,4.7,1,1,35.7,Needs Training,QA Specialist
+STU1015,CSE,6.01,84.3,84.6,1,1,3,5,1,0,61.1,85.3,87.5,8.0,1,1,72.0,Near-Ready,Full-Stack Developer
+STU1016,CSE,8.24,80.0,78.1,1,2,3,5,2,0,69.5,78.0,75.1,5.0,0,1,87.2,Ready,Full-Stack Developer
+STU1017,ISE,7.57,94.9,69.4,0,4,3,2,2,0,64.3,87.0,68.9,6.5,2,0,92.5,Ready,Cloud/DevOps Engineer
+STU1018,ISE,6.34,85.9,74.3,0,2,3,3,1,1,76.9,63.7,87.7,4.1,2,0,59.9,Near-Ready,Data Analyst
+STU1019,CSE,6.33,87.9,84.2,2,3,5,4,1,0,59.6,56.2,78.6,6.2,1,0,44.1,Needs Training,Cloud/DevOps Engineer
+STU1020,ECE,7.2,87.3,79.0,0,1,4,3,1,0,74.3,75.2,85.6,5.0,1,0,55.3,Near-Ready,Full-Stack Developer
+STU1021,CSE,9.0,91.4,83.3,0,2,3,2,1,0,81.9,43.8,55.7,5.8,1,0,69.8,Near-Ready,Data Analyst
+STU1022,CSE,7.27,83.4,95.8,0,4,5,6,2,0,69.1,42.4,59.7,6.6,1,0,86.4,Ready,Cloud/DevOps Engineer
+STU1023,ISE,6.15,71.6,63.9,2,4,4,1,2,0,64.7,39.2,60.2,7.7,1,0,36.6,Needs Training,Cloud/DevOps Engineer
+STU1024,ISE,7.28,85.2,92.6,1,1,1,3,0,0,71.2,79.6,72.2,7.7,0,0,49.3,Needs Training,Full-Stack Developer
+STU1025,ECE,7.25,76.8,78.9,0,3,3,3,1,0,69.6,45.0,91.9,3.0,1,0,58.2,Near-Ready,Cloud/DevOps Engineer
+STU1026,CSE,5.07,77.8,69.9,0,0,3,3,0,0,80.0,78.0,56.3,7.5,1,1,45.0,Needs Training,Full-Stack Developer
+STU1027,ISE,7.45,86.7,66.0,1,2,1,2,0,0,76.9,62.7,80.9,6.8,2,0,55.3,Near-Ready,Data Analyst
+STU1028,ISE,7.29,91.9,76.3,1,5,5,5,1,1,77.1,79.8,55.6,5.7,1,0,77.7,Ready,Full-Stack Developer
+STU1029,CSE,8.13,82.2,86.3,0,1,3,2,2,0,65.7,40.1,95.4,5.2,0,0,70.4,Near-Ready,QA Specialist
+STU1030,ECE,9.16,84.5,76.9,3,2,2,1,0,0,70.1,48.7,50.8,6.4,1,1,27.5,Needs Training,Data Analyst
+STU1031,CSE,8.51,95.6,91.6,0,2,3,2,1,1,69.8,68.2,78.9,6.8,1,0,72.1,Near-Ready,QA Specialist
+STU1032,CSE,7.26,83.9,64.9,0,0,3,1,1,1,46.9,52.2,80.6,7.1,2,0,50.5,Near-Ready,QA Specialist
+STU1033,CIVIL,6.5,100.0,77.9,0,3,3,0,0,0,81.0,15.1,77.4,6.2,1,0,11.2,Needs Training,Data Analyst
+STU1034,CIVIL,9.82,86.5,66.7,0,1,1,3,1,0,40.0,35.3,59.5,2.7,1,0,33.5,Needs Training,QA Specialist
+STU1035,MECH,7.55,67.9,81.3,0,4,5,3,1,0,75.7,40.0,57.3,5.8,1,1,56.4,Near-Ready,Data Analyst
+STU1036,CSE,7.51,88.0,86.0,1,5,1,4,2,0,69.0,41.3,85.3,4.7,2,0,84.3,Ready,Cloud/DevOps Engineer
+STU1037,CSE,7.48,85.0,74.2,1,3,4,1,0,0,60.7,72.3,82.6,9.6,2,0,61.3,Near-Ready,Cloud/DevOps Engineer
+STU1038,ECE,7.68,92.3,54.6,1,2,2,3,0,0,70.9,66.1,82.4,6.6,1,0,49.9,Needs Training,Full-Stack Developer
+STU1039,ISE,7.37,87.4,79.8,2,0,3,3,1,0,71.3,62.9,83.9,7.6,1,0,53.4,Near-Ready,Data Analyst
+STU1040,CSE,6.98,80.9,81.9,3,3,4,0,1,0,45.4,96.2,51.6,7.5,2,0,36.6,Needs Training,Cloud/DevOps Engineer
+STU1041,ISE,7.01,72.2,81.6,0,1,3,1,1,1,86.2,81.2,51.2,7.0,2,0,61.6,Near-Ready,Data Analyst
+STU1042,CSE,7.47,80.3,89.1,2,1,8,4,0,4,66.1,74.4,61.9,5.9,0,1,66.8,Near-Ready,Full-Stack Developer
+STU1043,CIVIL,7.01,75.2,68.4,2,1,2,1,1,0,99.7,33.1,64.2,5.7,0,1,23.1,Needs Training,Data Analyst
+STU1044,CSE,6.86,77.4,84.1,0,1,2,2,2,0,76.8,61.1,63.0,3.5,1,1,68.6,Near-Ready,Data Analyst
+STU1045,ECE,7.6,86.7,88.7,2,2,1,3,0,0,65.7,65.4,73.3,6.7,1,0,41.5,Needs Training,Full-Stack Developer
+STU1046,CSE,7.27,95.4,62.0,0,2,1,1,2,2,54.6,52.5,83.4,7.0,1,0,61.5,Near-Ready,QA Specialist
+STU1047,ISE,8.85,85.2,80.9,2,1,5,3,0,0,63.3,90.7,66.5,6.4,3,0,56.6,Near-Ready,Full-Stack Developer
+STU1048,ISE,5.11,72.4,73.5,0,0,2,2,1,0,67.2,60.9,60.2,6.7,0,0,34.5,Needs Training,QA Specialist
+STU1049,CSE,8.48,85.6,77.3,0,5,1,5,0,0,87.0,37.9,79.8,4.7,0,0,75.0,Ready,Data Analyst
+STU1050,CIVIL,8.62,91.6,81.1,0,0,2,1,1,0,83.4,42.0,66.6,6.1,1,1,41.2,Needs Training,Data Analyst
+STU1051,ECE,5.63,77.1,73.6,0,0,5,1,2,0,71.8,100.0,71.3,5.5,1,0,45.1,Needs Training,Data Analyst
+STU1052,CIVIL,7.19,80.9,71.9,0,1,4,5,1,1,91.5,52.4,66.0,7.5,2,1,59.5,Near-Ready,Data Analyst
+STU1053,MECH,7.17,82.1,78.3,0,1,4,0,0,1,34.8,22.6,74.1,6.6,1,0,11.3,Needs Training,QA Specialist
+STU1054,ISE,6.23,75.7,68.2,0,3,4,2,1,1,71.9,49.2,57.8,5.5,1,0,56.0,Near-Ready,Data Analyst
+STU1055,CIVIL,6.8,87.2,68.2,0,1,4,2,1,1,83.8,27.1,78.7,6.3,3,0,47.6,Needs Training,Data Analyst
+STU1056,CSE,6.5,81.0,84.1,3,0,1,3,1,0,73.2,76.5,69.6,4.9,1,0,41.4,Needs Training,Full-Stack Developer
+STU1057,CSE,9.08,85.4,67.7,0,1,3,1,1,0,45.0,24.8,60.8,6.0,1,0,52.4,Near-Ready,QA Specialist
+STU1058,CSE,8.34,74.9,84.0,3,4,1,4,1,1,85.8,34.8,76.4,7.4,0,1,61.2,Near-Ready,Data Analyst
+STU1059,CSE,8.64,78.5,82.2,0,2,4,4,1,0,76.4,60.1,60.8,4.5,0,1,72.6,Near-Ready,Data Analyst
+STU1060,ISE,8.15,87.8,62.5,3,0,4,2,1,0,70.1,80.0,61.3,6.4,0,0,40.7,Needs Training,Data Analyst
+STU1061,CSE,6.48,79.0,71.9,3,3,3,2,2,1,66.3,58.8,55.6,5.4,2,0,43.0,Needs Training,Cloud/DevOps Engineer
+STU1062,MECH,7.03,95.8,88.7,1,1,3,2,0,0,94.9,37.4,49.6,4.5,1,1,26.8,Needs Training,Data Analyst
+STU1063,ISE,7.94,78.8,69.2,1,1,3,2,0,0,71.7,63.3,76.4,9.3,0,1,58.7,Near-Ready,Data Analyst
+STU1064,CSE,6.4,83.8,73.8,0,0,4,5,1,3,61.4,51.6,84.0,8.4,1,0,68.4,Near-Ready,QA Specialist
+STU1065,ISE,8.14,89.5,82.2,2,3,2,4,1,0,52.8,80.4,64.6,5.6,0,1,65.3,Near-Ready,Full-Stack Developer
+STU1066,CSE,7.28,70.7,85.1,0,1,3,0,0,0,76.4,75.4,60.4,6.1,0,0,41.2,Needs Training,Data Analyst
+STU1067,MECH,7.16,67.9,75.7,0,0,4,3,0,1,79.8,50.3,48.3,3.5,1,0,30.3,Needs Training,Data Analyst
+STU1068,CSE,8.14,69.8,72.6,0,2,5,3,0,0,65.8,74.0,43.9,4.1,1,0,50.7,Near-Ready,Full-Stack Developer
+STU1069,CIVIL,7.9,92.1,90.8,0,3,2,2,0,0,56.6,64.9,78.7,4.8,0,0,31.4,Needs Training,Cloud/DevOps Engineer
+STU1070,ECE,7.18,77.6,93.7,3,1,2,2,0,0,85.0,84.6,46.3,6.4,1,0,29.4,Needs Training,Data Analyst
+STU1071,CSE,8.54,100.0,86.8,0,5,1,3,1,1,51.7,73.3,56.3,6.3,3,0,90.0,Ready,Full-Stack Developer
+STU1072,CSE,6.53,77.5,78.8,1,3,2,6,1,2,94.5,69.8,73.4,7.0,1,0,82.2,Ready,Full-Stack Developer
+STU1073,MECH,8.05,83.5,70.7,1,3,4,1,2,3,54.0,83.9,71.1,7.5,1,1,70.7,Near-Ready,Cloud/DevOps Engineer
+STU1074,ECE,8.03,94.3,70.5,0,4,2,0,0,0,45.8,60.3,73.9,6.9,2,1,52.4,Near-Ready,Cloud/DevOps Engineer
+STU1075,ECE,7.22,98.0,82.7,3,1,2,1,1,0,47.7,46.1,70.1,4.9,3,0,16.8,Needs Training,QA Specialist
+STU1076,ECE,7.79,98.5,81.8,1,2,4,1,1,1,48.4,63.6,65.7,7.0,0,0,37.0,Needs Training,QA Specialist
+STU1077,CSE,6.37,91.7,90.6,1,2,3,0,0,1,61.5,53.6,56.3,7.5,1,0,26.3,Needs Training,QA Specialist
+STU1078,ISE,8.33,90.2,83.9,3,2,4,1,0,0,58.0,70.9,62.4,5.9,3,0,33.7,Needs Training,QA Specialist
+STU1079,CSE,7.33,86.7,64.5,2,2,1,4,1,0,80.4,61.1,66.5,3.7,1,0,50.9,Near-Ready,Data Analyst
+STU1080,MECH,7.03,88.2,87.5,2,3,3,1,0,0,78.2,67.3,47.3,8.3,1,0,28.5,Needs Training,Data Analyst
+STU1081,ECE,8.44,77.6,69.0,1,3,6,6,1,1,61.6,38.3,60.6,6.6,3,0,67.3,Near-Ready,Cloud/DevOps Engineer
+STU1082,CSE,6.87,75.5,74.5,0,2,3,1,0,0,100.0,69.1,65.5,2.3,1,0,46.9,Needs Training,Data Analyst
+STU1083,CSE,6.23,82.0,80.3,3,3,1,2,1,0,61.4,36.9,61.7,9.6,0,0,35.8,Needs Training,Cloud/DevOps Engineer
+STU1084,CSE,6.1,80.6,96.0,0,1,3,3,0,0,63.4,77.3,65.9,5.8,0,1,47.0,Needs Training,Full-Stack Developer
+STU1085,CSE,8.05,78.4,100.0,3,3,6,0,1,0,45.8,77.3,78.0,10.0,1,0,60.8,Near-Ready,Cloud/DevOps Engineer
+STU1086,ECE,6.35,87.6,83.5,0,5,4,6,0,0,63.8,66.3,79.5,7.1,2,0,63.6,Near-Ready,Full-Stack Developer
+STU1087,ECE,9.08,89.6,76.4,3,0,4,4,1,0,69.5,65.6,88.1,6.2,0,0,57.4,Near-Ready,Full-Stack Developer
+STU1088,MECH,5.63,82.7,82.8,1,1,1,1,1,0,47.2,56.0,51.9,6.8,0,0,13.9,Needs Training,QA Specialist
+STU1089,ISE,9.03,93.8,86.0,0,2,5,2,1,0,57.5,49.1,65.0,5.4,0,0,57.3,Near-Ready,QA Specialist
+STU1090,CSE,7.69,72.9,75.1,1,0,1,7,0,1,69.9,59.7,84.7,6.6,1,1,60.6,Near-Ready,QA Specialist
+STU1091,ECE,7.41,80.5,94.2,0,2,5,2,1,1,57.1,95.7,49.1,9.5,2,0,59.6,Near-Ready,QA Specialist
+STU1092,ECE,7.01,76.3,80.1,0,0,2,2,0,0,54.0,64.1,55.9,5.2,2,1,28.0,Needs Training,QA Specialist
+STU1093,ISE,7.86,67.1,82.5,3,2,1,5,1,1,76.7,35.8,62.6,7.3,0,0,42.3,Needs Training,Data Analyst
+STU1094,ECE,7.47,81.3,84.0,1,1,3,4,0,3,45.8,29.2,94.5,5.4,0,0,34.0,Needs Training,QA Specialist
+STU1095,ISE,8.49,81.0,81.8,0,3,6,1,1,0,48.7,34.1,58.3,6.2,0,0,46.8,Needs Training,Cloud/DevOps Engineer
+STU1096,ISE,7.6,94.1,85.6,2,2,3,4,1,0,67.7,53.2,83.0,9.5,0,0,58.1,Near-Ready,QA Specialist
+STU1097,ISE,7.64,87.0,72.4,0,5,2,2,2,0,77.7,82.8,69.7,7.3,3,0,98.0,Ready,Data Analyst
+STU1098,CSE,7.17,73.8,73.0,1,3,2,5,1,1,69.6,41.6,56.2,7.6,0,1,65.2,Near-Ready,Cloud/DevOps Engineer
+STU1099,CSE,7.45,96.8,68.1,3,1,2,2,1,0,61.6,85.6,100.0,6.6,1,0,59.7,Near-Ready,QA Specialist
+STU1100,CSE,7.78,91.8,82.0,3,1,3,1,1,1,60.4,63.2,72.3,10.0,0,0,39.8,Needs Training,QA Specialist
+STU1101,ECE,5.96,86.7,85.0,2,3,7,0,2,2,80.2,68.7,74.5,5.1,1,1,48.2,Needs Training,Data Analyst
+STU1102,CSE,6.29,80.2,82.1,0,0,1,2,1,1,77.9,68.2,76.4,4.1,1,0,48.0,Needs Training,Data Analyst
+STU1103,ISE,8.17,74.3,93.1,2,0,3,1,2,0,65.7,70.6,75.5,9.0,2,0,64.8,Near-Ready,QA Specialist
+STU1104,CIVIL,7.65,79.0,77.9,0,1,3,1,1,2,60.8,52.6,95.8,5.9,3,0,35.1,Needs Training,QA Specialist
+STU1105,CSE,7.33,90.7,84.0,2,1,4,1,1,0,65.5,18.0,91.4,7.1,1,0,27.3,Needs Training,QA Specialist
+STU1106,ISE,7.52,97.1,68.2,1,2,3,3,0,0,54.1,49.4,58.8,9.1,2,0,44.7,Needs Training,QA Specialist
+STU1107,ECE,7.81,94.3,74.5,0,4,3,6,1,0,62.7,44.0,94.2,7.1,1,0,80.5,Ready,Cloud/DevOps Engineer
+STU1108,CSE,7.01,78.1,84.3,3,2,3,2,0,0,57.7,65.6,61.6,9.8,0,0,34.5,Needs Training,QA Specialist
+STU1109,CSE,6.8,73.0,85.6,2,6,3,0,0,0,63.5,63.9,73.9,6.7,2,0,39.2,Needs Training,Cloud/DevOps Engineer
+STU1110,CSE,7.68,83.1,75.4,3,1,7,1,1,0,58.2,55.1,52.6,5.4,2,0,23.9,Needs Training,QA Specialist
+STU1111,CSE,6.62,67.9,77.4,0,2,2,2,0,0,72.9,91.6,82.4,3.0,0,0,58.8,Near-Ready,Data Analyst
+STU1112,CIVIL,7.87,84.6,64.3,0,1,2,5,2,0,77.3,48.5,66.3,7.0,0,0,56.1,Near-Ready,Data Analyst
+STU1113,MECH,5.97,80.8,74.8,2,3,3,4,0,2,59.3,19.9,56.2,3.1,3,1,8.8,Needs Training,Cloud/DevOps Engineer
+STU1114,ECE,8.43,78.3,86.0,0,3,3,1,1,0,52.8,62.2,84.3,7.0,2,0,69.2,Near-Ready,Cloud/DevOps Engineer
+STU1115,MECH,7.93,69.2,83.2,1,2,4,2,1,0,75.7,81.4,87.2,8.7,1,1,69.4,Near-Ready,Data Analyst
+STU1116,MECH,7.73,86.1,82.5,0,4,2,4,2,0,67.8,65.2,87.6,6.5,2,0,82.8,Ready,Full-Stack Developer
+STU1117,CSE,8.38,77.7,78.4,3,2,3,3,0,0,59.5,53.6,51.7,6.8,2,0,32.7,Needs Training,QA Specialist
+STU1118,MECH,9.0,72.6,78.1,0,3,3,2,1,1,85.6,64.3,88.9,7.9,1,0,68.1,Near-Ready,Data Analyst
+STU1119,ISE,8.41,59.0,72.1,1,2,3,2,1,1,56.5,93.1,66.4,7.5,1,1,73.3,Near-Ready,QA Specialist
+STU1120,MECH,5.84,81.8,84.3,0,2,2,2,2,2,35.1,44.2,94.6,8.2,1,0,46.3,Needs Training,QA Specialist
+STU1121,MECH,6.35,96.2,81.8,1,1,3,0,2,0,54.4,60.6,77.5,6.5,1,1,37.7,Needs Training,QA Specialist
+STU1122,CSE,6.94,95.3,82.4,0,3,1,5,1,0,89.3,72.1,73.0,3.1,0,1,82.6,Ready,Full-Stack Developer
+STU1123,CSE,7.52,78.3,73.3,0,3,5,3,1,0,60.2,64.6,70.1,8.3,3,0,66.3,Near-Ready,Cloud/DevOps Engineer
+STU1124,CSE,7.97,77.2,58.6,1,2,4,3,0,1,57.3,55.5,69.8,6.1,3,0,57.5,Near-Ready,QA Specialist
+STU1125,ISE,6.85,85.8,87.9,1,0,3,2,2,0,65.4,52.3,61.8,5.2,0,0,36.1,Needs Training,QA Specialist
+STU1126,MECH,7.67,74.0,73.7,1,1,4,5,1,0,80.2,54.9,57.2,7.0,2,0,54.4,Near-Ready,Data Analyst
+STU1127,MECH,6.82,84.4,70.2,2,1,3,2,1,0,63.8,69.6,65.6,6.8,0,0,24.4,Needs Training,QA Specialist
+STU1128,CSE,6.95,88.1,84.2,0,5,3,2,1,1,73.9,68.5,84.3,5.4,1,1,75.1,Ready,Data Analyst
+STU1129,ISE,6.23,91.8,74.5,0,1,4,2,2,1,62.2,97.7,53.2,4.6,3,0,60.5,Near-Ready,QA Specialist
+STU1130,ISE,6.67,81.2,87.5,0,3,3,0,0,0,74.0,32.3,86.1,7.2,3,0,36.8,Needs Training,Data Analyst
+STU1131,CSE,6.28,80.4,83.6,1,2,4,3,1,0,67.7,91.6,71.7,5.2,3,0,60.0,Near-Ready,Full-Stack Developer
+STU1132,CSE,6.62,75.0,84.2,1,3,2,4,2,1,59.0,56.3,79.4,6.7,1,1,68.8,Near-Ready,Cloud/DevOps Engineer
+STU1133,CSE,8.45,75.4,65.7,2,4,5,1,1,0,68.9,58.4,80.0,7.1,2,0,67.6,Near-Ready,Cloud/DevOps Engineer
+STU1134,CIVIL,6.65,80.2,88.9,1,3,4,4,2,0,56.9,75.5,81.1,8.0,0,1,62.4,Near-Ready,Full-Stack Developer
+STU1135,CSE,9.87,84.9,80.4,1,3,2,3,1,0,44.3,75.3,70.3,9.7,0,1,93.5,Ready,Full-Stack Developer
+STU1136,ISE,7.94,89.3,74.7,1,2,3,2,2,1,64.7,80.8,70.6,6.9,1,0,74.0,Near-Ready,QA Specialist
+STU1137,ECE,7.67,75.6,79.3,3,3,4,5,1,0,45.7,84.7,80.7,5.9,1,0,50.1,Near-Ready,Full-Stack Developer
+STU1138,ISE,6.73,93.9,62.0,0,2,4,3,1,0,74.0,59.3,57.5,9.0,2,0,70.3,Near-Ready,Data Analyst
+STU1139,CIVIL,8.13,79.8,81.7,1,2,4,2,1,1,64.4,85.0,55.7,8.1,1,0,48.4,Needs Training,QA Specialist
+STU1140,CIVIL,6.98,81.8,68.7,1,5,5,4,2,2,86.3,48.7,64.4,6.8,1,1,62.0,Near-Ready,Data Analyst
+STU1141,CSE,7.61,76.0,65.8,0,4,2,2,1,0,60.0,54.5,73.5,6.9,0,0,66.8,Near-Ready,Cloud/DevOps Engineer
+STU1142,ISE,9.8,62.6,64.3,0,1,3,2,0,0,64.7,56.7,93.1,6.5,0,0,55.4,Near-Ready,QA Specialist
+STU1143,CSE,7.41,89.1,88.0,1,2,3,3,2,1,43.0,50.5,70.6,6.7,1,0,72.2,Near-Ready,QA Specialist
+STU1144,CSE,8.53,87.9,72.3,2,3,3,5,1,0,48.4,61.1,94.0,6.3,1,0,73.2,Near-Ready,Cloud/DevOps Engineer
+STU1145,CSE,6.87,79.7,91.8,1,2,2,2,0,1,39.8,76.1,76.2,5.0,1,0,50.1,Near-Ready,QA Specialist
+STU1146,ECE,7.47,82.5,73.2,3,2,3,2,0,0,81.2,71.7,64.6,6.5,1,0,30.9,Needs Training,Data Analyst
+STU1147,ISE,9.09,86.1,62.6,0,0,2,2,0,0,58.1,49.0,83.8,9.1,2,1,65.2,Near-Ready,QA Specialist
+STU1148,CSE,6.94,69.5,68.0,0,3,6,4,1,0,84.9,47.5,67.1,5.3,4,0,68.2,Near-Ready,Data Analyst
+STU1149,CSE,9.13,77.8,89.1,2,2,4,4,0,0,24.8,44.6,73.0,6.1,2,0,46.1,Needs Training,QA Specialist
+STU1150,CIVIL,8.14,88.4,76.6,3,3,2,1,2,0,88.2,61.6,54.0,5.2,0,1,35.6,Needs Training,Data Analyst
+STU1151,CSE,6.99,72.0,73.1,0,2,1,1,1,1,64.0,31.5,51.9,8.2,5,1,48.5,Needs Training,QA Specialist
+STU1152,CSE,8.07,84.3,79.4,3,3,4,1,1,1,70.1,44.0,76.6,7.7,0,0,43.3,Needs Training,Data Analyst
+STU1153,ISE,8.38,71.1,82.5,0,2,4,0,0,0,49.1,51.7,83.2,4.6,0,0,32.1,Needs Training,QA Specialist
+STU1154,CIVIL,8.06,85.7,88.1,1,2,2,5,1,1,72.9,79.0,93.3,3.5,0,0,61.8,Near-Ready,Full-Stack Developer
+STU1155,CSE,6.09,81.7,91.0,0,2,6,0,1,2,59.4,57.6,60.3,7.8,0,0,57.6,Near-Ready,QA Specialist
+STU1156,ECE,6.85,69.1,74.8,0,3,3,3,1,0,47.1,78.1,87.6,4.5,2,1,52.1,Near-Ready,Full-Stack Developer
+STU1157,ECE,7.28,91.3,66.1,1,2,1,4,0,0,46.9,63.4,85.8,7.7,2,0,50.6,Near-Ready,QA Specialist
+STU1158,CSE,7.43,76.1,74.3,3,1,3,3,1,0,46.6,51.5,64.1,5.5,2,1,40.9,Needs Training,QA Specialist
+STU1159,ECE,8.06,75.5,80.3,3,1,1,1,0,0,70.7,52.2,86.7,7.5,1,0,18.2,Needs Training,Data Analyst
+STU1160,ISE,7.66,83.6,69.3,0,3,2,3,0,0,55.5,39.0,81.3,7.2,1,0,49.6,Needs Training,Cloud/DevOps Engineer
+STU1161,ECE,6.3,91.2,69.4,2,0,3,2,0,1,40.4,100.0,83.7,5.7,2,0,21.8,Needs Training,QA Specialist
+STU1162,ECE,7.84,73.9,81.1,0,0,2,2,2,2,70.5,80.0,96.0,5.2,1,0,73.8,Near-Ready,Data Analyst
+STU1163,ISE,8.05,82.5,77.6,0,3,3,1,0,1,32.4,70.9,83.2,7.4,0,0,46.2,Needs Training,Cloud/DevOps Engineer
+STU1164,CSE,8.0,85.4,78.3,0,2,3,2,1,0,84.9,36.5,44.4,5.5,0,0,55.3,Near-Ready,Data Analyst
+STU1165,MECH,8.47,87.5,71.2,0,2,2,3,2,1,94.8,51.9,73.9,8.2,1,0,74.4,Near-Ready,Data Analyst
+STU1166,CSE,8.25,83.4,75.9,0,0,5,3,1,0,45.3,42.4,51.2,5.3,1,1,53.4,Near-Ready,QA Specialist
+STU1167,CSE,7.91,79.1,69.7,3,2,1,3,0,2,80.8,62.3,71.8,7.0,0,0,46.4,Needs Training,Data Analyst
+STU1168,CSE,7.44,75.4,86.0,0,1,3,1,1,1,70.2,43.3,71.1,5.9,1,1,54.7,Near-Ready,Data Analyst
+STU1169,ISE,6.01,82.7,87.3,2,2,3,5,1,0,57.5,47.9,63.0,6.5,0,0,34.1,Needs Training,QA Specialist
+STU1170,ECE,7.89,73.4,61.4,0,3,3,3,1,1,58.2,43.8,57.7,5.4,0,1,65.7,Near-Ready,Cloud/DevOps Engineer
+STU1171,CSE,7.69,58.6,69.6,0,1,4,2,1,0,74.8,55.7,63.6,6.2,2,1,63.3,Near-Ready,Data Analyst
+STU1172,ISE,7.74,85.5,64.5,0,5,4,2,2,0,64.4,61.3,66.0,2.7,0,0,62.9,Near-Ready,Cloud/DevOps Engineer
+STU1173,CSE,6.35,89.2,72.1,0,1,1,5,2,1,26.1,56.2,68.4,5.3,1,1,62.6,Near-Ready,QA Specialist
+STU1174,ECE,6.53,63.1,77.2,1,2,4,3,2,1,96.1,87.6,71.3,5.6,3,0,70.5,Near-Ready,Full-Stack Developer
+STU1175,CSE,8.45,73.9,65.0,3,2,2,4,0,0,71.5,74.6,77.0,6.4,2,1,50.4,Near-Ready,Full-Stack Developer
+STU1176,ECE,7.46,87.0,69.7,1,1,1,3,1,0,64.2,45.9,66.2,8.4,2,0,57.5,Near-Ready,QA Specialist
+STU1177,ISE,8.11,98.5,69.0,3,3,3,5,0,0,54.2,65.9,85.4,5.5,0,0,40.7,Needs Training,Full-Stack Developer
+STU1178,CIVIL,7.53,82.2,79.9,1,1,4,2,2,1,62.2,47.4,69.5,8.6,1,0,43.6,Needs Training,QA Specialist
+STU1179,CSE,7.53,76.2,78.6,0,1,1,7,0,0,84.0,52.9,81.1,5.2,3,0,69.8,Near-Ready,Data Analyst
+STU1180,CSE,8.34,80.5,71.5,1,1,4,4,1,0,68.9,68.6,66.3,4.8,0,0,68.8,Near-Ready,Full-Stack Developer
+STU1181,CSE,7.04,93.0,79.6,0,1,3,1,1,0,70.6,72.0,100.0,3.7,0,1,50.4,Near-Ready,Data Analyst
+STU1182,CIVIL,7.59,76.8,73.1,0,4,4,1,1,0,46.3,49.4,75.6,7.4,3,1,52.3,Near-Ready,Cloud/DevOps Engineer
+STU1183,MECH,7.08,75.6,75.6,1,0,1,2,0,0,59.8,40.1,89.6,6.6,3,0,32.6,Needs Training,QA Specialist
+STU1184,CSE,7.11,78.1,93.1,3,1,2,2,1,2,65.8,61.6,61.7,7.3,3,1,49.6,Needs Training,QA Specialist
+STU1185,ECE,7.22,74.4,90.1,2,1,6,3,0,0,75.4,67.8,64.6,6.7,2,1,32.7,Needs Training,Full-Stack Developer
+STU1186,MECH,7.7,83.0,66.3,0,1,4,3,1,0,58.8,48.5,67.0,6.5,3,0,42.8,Needs Training,QA Specialist
+STU1187,ISE,7.07,95.0,85.5,1,1,4,2,0,0,78.9,74.7,99.7,6.9,1,0,51.3,Near-Ready,Data Analyst
+STU1188,ISE,8.63,84.6,85.3,0,1,2,3,1,1,47.8,71.5,67.4,9.7,0,0,77.4,Ready,Full-Stack Developer
+STU1189,CSE,6.69,80.0,67.7,0,0,1,3,0,0,66.0,48.2,60.1,5.8,2,1,41.7,Needs Training,QA Specialist
+STU1190,CSE,7.33,79.7,85.4,0,3,2,2,1,1,63.5,80.3,85.6,9.6,0,1,87.4,Ready,Cloud/DevOps Engineer
+STU1191,MECH,7.1,69.5,91.8,0,0,3,4,1,0,42.3,80.9,70.7,7.8,3,0,42.1,Needs Training,Full-Stack Developer
+STU1192,CIVIL,8.8,89.1,67.9,0,3,2,2,1,0,64.3,97.2,67.4,7.0,0,0,57.7,Near-Ready,Cloud/DevOps Engineer
+STU1193,ECE,7.68,81.4,69.7,0,1,4,6,0,0,56.3,90.8,62.7,7.3,1,1,61.5,Near-Ready,Full-Stack Developer
+STU1194,CSE,8.43,80.6,87.2,2,6,3,8,0,1,86.2,43.8,75.9,1.7,0,1,79.3,Ready,Data Analyst
+STU1195,CSE,6.16,100.0,80.4,1,1,3,2,1,0,58.8,76.6,82.8,6.1,0,1,49.9,Needs Training,QA Specialist
+STU1196,ECE,7.74,84.4,83.0,0,2,1,5,1,3,70.3,75.8,79.5,5.5,0,0,74.2,Near-Ready,Full-Stack Developer
+STU1197,MECH,8.3,76.0,81.1,0,1,3,2,1,0,46.5,53.7,64.2,9.7,0,0,48.2,Needs Training,QA Specialist
+STU1198,MECH,7.57,78.6,81.5,0,1,4,5,0,1,68.5,68.2,58.1,6.0,1,0,51.7,Near-Ready,Full-Stack Developer
+STU1199,ECE,8.46,91.2,66.1,0,4,3,3,0,2,58.8,26.2,21.8,6.5,2,0,43.6,Needs Training,Cloud/DevOps Engineer
+STU1200,ECE,7.03,82.9,87.4,0,1,2,2,0,1,53.4,25.7,58.7,6.4,2,1,34.4,Needs Training,QA Specialist
+STU1201,CSE,8.77,70.5,88.5,0,2,2,3,1,0,100.0,29.1,65.5,4.5,3,0,67.8,Near-Ready,Data Analyst
+STU1202,CSE,9.57,89.4,75.9,2,3,4,1,0,0,59.7,67.0,69.3,5.7,0,1,65.0,Near-Ready,Cloud/DevOps Engineer
+STU1203,MECH,7.17,76.7,77.6,0,0,1,3,0,1,61.8,67.9,66.8,7.7,3,0,37.2,Needs Training,Full-Stack Developer
+STU1204,ECE,7.1,97.0,64.2,0,1,4,0,1,0,78.5,55.1,100.0,3.3,2,1,43.2,Needs Training,Data Analyst
+STU1205,CSE,8.81,90.6,82.6,1,1,1,1,1,0,53.5,91.0,75.9,7.0,4,0,72.7,Near-Ready,QA Specialist
+STU1206,CSE,8.92,78.4,83.1,2,1,2,2,0,1,71.0,77.8,55.1,5.1,4,0,54.1,Near-Ready,Data Analyst
+STU1207,ECE,7.03,92.2,77.4,1,3,1,2,0,2,72.7,31.2,77.9,8.4,1,0,43.2,Needs Training,Data Analyst
+STU1208,CSE,7.12,82.5,88.1,2,1,1,0,1,0,68.7,56.9,74.7,7.1,0,0,38.7,Needs Training,QA Specialist
+STU1209,CSE,7.25,88.8,75.0,0,2,2,0,0,2,99.4,43.1,57.4,4.2,1,1,46.6,Needs Training,Data Analyst
+STU1210,ISE,6.29,85.9,83.1,3,3,4,3,1,0,52.9,67.5,73.5,5.9,1,0,42.5,Needs Training,Full-Stack Developer
+STU1211,ECE,6.67,75.2,68.8,2,1,3,3,1,1,88.1,59.4,76.4,7.2,1,0,48.9,Needs Training,Data Analyst
+STU1212,ECE,6.6,76.9,77.8,1,2,4,1,0,0,72.1,44.1,82.3,6.0,1,1,38.3,Needs Training,Data Analyst
+STU1213,CSE,6.81,90.2,76.4,0,3,2,3,1,1,78.6,90.5,48.7,6.7,1,1,76.1,Ready,Full-Stack Developer
+STU1214,ECE,7.47,79.3,80.0,0,1,3,5,1,1,70.1,61.0,77.8,6.5,0,0,63.1,Near-Ready,Data Analyst
+STU1215,CSE,7.71,78.8,74.7,0,2,5,4,1,1,93.2,52.5,86.9,7.8,1,1,87.4,Ready,Data Analyst
+STU1216,CSE,8.9,74.4,76.8,1,3,5,0,1,0,60.2,55.4,92.7,7.2,0,0,68.7,Near-Ready,Cloud/DevOps Engineer
+STU1217,ECE,6.6,85.4,85.4,3,2,3,1,1,1,72.5,89.1,55.3,6.4,1,0,39.6,Needs Training,Data Analyst
+STU1218,ECE,8.39,98.5,74.1,3,0,4,3,2,0,84.6,76.4,68.2,6.5,1,0,54.3,Near-Ready,Full-Stack Developer
+STU1219,MECH,7.31,73.5,63.5,2,3,4,3,2,1,56.6,57.1,69.4,4.9,0,0,33.8,Needs Training,Cloud/DevOps Engineer
+STU1220,ECE,7.46,82.2,93.7,0,2,3,2,1,1,80.0,42.1,78.1,8.7,1,0,68.9,Near-Ready,Data Analyst
+STU1221,ISE,8.11,93.3,90.4,0,2,2,7,0,0,64.7,44.9,68.0,10.0,2,0,74.8,Near-Ready,QA Specialist
+STU1222,CSE,6.49,81.4,66.4,1,0,3,1,0,1,46.5,51.3,61.4,6.0,1,0,19.2,Needs Training,QA Specialist
+STU1223,ISE,7.84,85.6,84.2,0,1,3,4,0,0,43.2,69.1,72.6,6.6,0,1,55.8,Near-Ready,Full-Stack Developer
+STU1224,CSE,7.65,73.5,73.5,0,0,5,2,0,0,63.6,73.6,65.9,8.0,0,0,43.9,Needs Training,QA Specialist
+STU1225,CSE,7.94,85.4,80.4,1,1,3,3,2,1,79.9,46.9,76.7,8.0,1,1,82.9,Ready,Data Analyst
+STU1226,CIVIL,7.76,80.5,80.6,0,1,2,1,0,0,33.8,74.4,60.3,6.8,0,1,20.5,Needs Training,QA Specialist
+STU1227,ISE,9.71,89.9,75.9,1,2,4,6,2,0,68.0,43.6,57.7,5.0,2,0,77.6,Ready,QA Specialist
+STU1228,MECH,6.93,91.5,70.9,2,3,4,5,2,0,78.4,49.0,85.8,9.2,2,0,62.7,Near-Ready,Data Analyst
+STU1229,ECE,7.02,100.0,71.8,2,3,1,2,2,0,45.8,33.9,97.3,7.5,0,0,46.2,Needs Training,Cloud/DevOps Engineer
+STU1230,ECE,6.94,86.6,69.8,0,2,5,4,1,0,55.5,33.4,91.9,6.8,1,1,53.8,Near-Ready,QA Specialist
+STU1231,ISE,7.0,84.6,70.5,0,2,2,0,0,0,73.6,43.5,69.1,5.4,1,0,39.0,Needs Training,Data Analyst
+STU1232,ISE,6.93,83.6,77.4,1,4,1,3,0,0,77.7,59.5,82.7,6.6,2,0,55.6,Near-Ready,Data Analyst
+STU1233,ISE,8.57,79.2,71.6,0,1,2,2,0,0,89.1,42.1,61.8,3.8,0,1,50.2,Near-Ready,Data Analyst
+STU1234,CSE,8.78,84.7,84.1,0,3,5,4,1,1,56.2,87.0,76.1,7.6,1,0,89.9,Ready,Full-Stack Developer
+STU1235,ECE,6.99,79.6,91.4,3,3,4,2,1,1,52.8,43.2,63.0,8.0,2,0,29.8,Needs Training,Cloud/DevOps Engineer
+STU1236,CSE,6.75,83.3,72.8,0,4,5,3,1,0,89.8,63.3,85.1,6.8,0,0,66.8,Near-Ready,Data Analyst
+STU1237,CSE,7.92,92.5,80.2,0,2,4,6,1,1,53.7,83.8,83.5,5.1,1,1,80.7,Ready,Full-Stack Developer
+STU1238,ECE,7.0,73.9,82.5,0,4,1,2,1,2,72.6,61.7,94.9,7.2,2,1,76.0,Ready,Data Analyst
+STU1239,CSE,8.07,91.1,82.2,0,3,2,3,0,1,97.7,53.4,67.2,7.7,1,0,72.9,Near-Ready,Data Analyst
+STU1240,CIVIL,7.68,92.5,78.7,0,2,1,2,1,0,76.3,62.6,88.9,5.4,3,0,52.1,Near-Ready,Data Analyst
+STU1241,CIVIL,6.14,81.1,84.7,1,3,4,5,1,1,76.7,49.9,76.1,7.9,0,1,47.7,Needs Training,Data Analyst
+STU1242,CIVIL,8.89,65.0,82.3,1,2,2,3,2,0,84.2,42.0,70.9,7.3,3,1,63.7,Near-Ready,Data Analyst
+STU1243,ISE,9.12,77.1,66.9,1,2,2,3,0,0,72.9,71.0,74.0,6.1,0,1,61.6,Near-Ready,Full-Stack Developer
+STU1244,CSE,6.95,92.4,85.8,1,4,3,4,1,1,76.8,49.5,90.4,5.7,1,0,66.1,Near-Ready,Data Analyst
+STU1245,CIVIL,7.15,81.8,86.0,2,4,4,3,0,1,59.9,76.9,68.4,6.2,0,1,36.2,Needs Training,Full-Stack Developer
+STU1246,ISE,7.76,74.0,71.1,2,1,2,8,0,0,82.4,74.3,69.0,5.0,0,0,56.7,Near-Ready,Full-Stack Developer
+STU1247,CIVIL,7.8,78.0,78.3,0,1,3,4,1,1,71.2,63.0,45.2,6.9,1,0,48.7,Needs Training,Data Analyst
+STU1248,CIVIL,8.09,88.7,84.1,3,0,4,1,1,1,42.8,77.5,68.2,7.3,0,1,18.5,Needs Training,QA Specialist
+STU1249,MECH,9.31,86.4,76.1,1,3,2,3,1,0,68.6,50.2,73.2,8.3,1,0,54.4,Near-Ready,Cloud/DevOps Engineer
+STU1250,CSE,7.34,80.1,87.7,3,1,3,0,1,0,32.5,74.1,60.9,6.9,2,1,45.1,Needs Training,QA Specialist
+STU1251,ISE,6.78,79.1,99.3,0,6,2,2,1,1,75.7,74.0,57.9,7.1,0,0,67.7,Near-Ready,Data Analyst
+STU1252,MECH,6.26,78.9,70.9,0,1,5,2,1,1,61.5,54.6,47.8,6.1,3,1,36.0,Needs Training,QA Specialist
+STU1253,CSE,6.84,74.6,65.6,0,1,7,1,1,0,93.6,52.3,63.0,5.2,1,0,55.4,Near-Ready,Data Analyst
+STU1254,CSE,7.47,94.9,80.7,0,3,4,3,1,0,72.3,65.9,87.1,5.9,0,0,72.7,Near-Ready,Full-Stack Developer
+STU1255,ISE,9.12,79.4,84.5,0,3,2,3,1,2,78.9,95.4,52.2,8.6,2,0,98.0,Ready,Full-Stack Developer
+STU1256,CIVIL,7.03,91.7,75.9,1,0,1,3,1,0,49.3,55.8,79.5,7.5,1,0,26.4,Needs Training,QA Specialist
+STU1257,ECE,7.7,94.2,91.1,0,2,3,0,1,0,75.3,51.9,80.6,7.1,2,1,59.5,Near-Ready,Data Analyst
+STU1258,ISE,7.49,90.0,66.0,0,1,3,3,1,0,55.4,81.2,99.4,3.8,1,0,60.0,Near-Ready,Full-Stack Developer
+STU1259,CSE,8.57,78.5,84.2,3,3,2,5,0,1,81.4,61.2,82.5,7.0,2,0,61.8,Near-Ready,Data Analyst
+STU1260,ECE,9.77,85.2,72.5,0,1,1,2,0,0,48.2,75.6,81.5,4.5,2,0,55.6,Near-Ready,QA Specialist
+STU1261,CIVIL,7.02,81.8,93.5,0,3,7,1,0,0,66.6,86.5,74.4,4.6,1,1,46.4,Needs Training,Cloud/DevOps Engineer
+STU1262,CSE,7.06,74.8,95.9,0,5,4,2,1,0,47.6,25.7,70.0,4.8,1,0,50.4,Near-Ready,Cloud/DevOps Engineer
+STU1263,ISE,8.44,84.6,71.1,0,0,7,3,0,0,66.9,59.3,80.2,5.3,1,0,51.1,Near-Ready,QA Specialist
+STU1264,MECH,8.11,72.6,73.1,1,1,4,5,1,1,95.3,55.9,85.0,7.8,1,0,69.7,Near-Ready,Data Analyst
+STU1265,ECE,9.16,91.5,85.7,0,2,2,1,1,2,75.8,42.7,72.0,6.8,0,1,72.1,Near-Ready,Data Analyst
+STU1266,ECE,8.03,78.3,74.5,0,1,2,0,1,0,64.5,25.5,85.5,5.1,0,0,43.5,Needs Training,QA Specialist
+STU1267,ECE,7.18,83.6,77.6,3,5,4,2,2,0,28.1,31.4,100.0,5.6,1,0,25.6,Needs Training,Cloud/DevOps Engineer
+STU1268,ISE,8.03,84.3,78.2,1,1,2,4,2,1,57.0,61.9,70.9,7.2,1,1,77.3,Ready,QA Specialist
+STU1269,CSE,8.5,79.9,60.7,0,3,5,1,2,0,72.1,50.4,71.2,7.5,2,0,83.9,Ready,Data Analyst
+STU1270,MECH,8.24,86.7,77.9,0,2,4,5,1,0,57.3,45.6,68.9,6.7,3,0,53.4,Near-Ready,QA Specialist
+STU1271,MECH,7.96,78.2,71.8,0,2,1,2,1,0,86.4,61.7,71.6,4.8,0,1,57.1,Near-Ready,Data Analyst
+STU1272,MECH,8.46,89.0,73.6,2,0,1,1,0,0,66.1,47.5,84.7,5.9,2,0,27.0,Needs Training,QA Specialist
+STU1273,CIVIL,8.55,71.2,91.0,2,2,4,2,0,0,81.2,83.2,71.0,10.0,1,0,43.4,Needs Training,Data Analyst
+STU1274,ISE,8.74,83.0,66.7,3,2,2,5,2,2,68.1,48.8,72.3,4.7,2,0,66.1,Near-Ready,QA Specialist
+STU1275,ISE,8.08,97.5,85.3,0,4,2,0,0,0,60.9,87.1,67.0,7.1,1,1,70.3,Near-Ready,Cloud/DevOps Engineer
+STU1276,ECE,7.35,74.0,75.5,0,0,5,4,1,1,57.9,59.5,75.9,9.7,1,0,53.4,Near-Ready,QA Specialist
+STU1277,ECE,7.63,76.6,75.5,0,3,3,3,2,1,49.8,48.3,64.0,6.1,3,0,64.0,Near-Ready,Cloud/DevOps Engineer
+STU1278,ECE,8.59,86.1,85.1,1,3,4,1,1,1,81.4,47.0,55.3,9.3,0,0,60.6,Near-Ready,Data Analyst
+STU1279,ECE,6.76,83.4,81.1,0,3,1,2,0,0,58.6,87.2,75.4,5.5,0,1,45.5,Needs Training,Cloud/DevOps Engineer
+STU1280,MECH,7.83,84.8,83.1,2,2,2,4,2,1,72.8,72.5,93.8,3.5,1,0,51.2,Near-Ready,Full-Stack Developer
+STU1281,CSE,7.15,85.9,86.7,1,0,3,4,1,0,57.1,46.3,66.5,5.6,1,0,42.3,Needs Training,QA Specialist
+STU1282,ISE,7.53,87.1,75.0,0,2,3,1,1,0,48.8,62.1,57.5,5.4,0,0,49.6,Needs Training,QA Specialist
+STU1283,CSE,8.65,90.9,72.5,0,2,2,3,1,1,73.3,17.5,93.0,4.0,0,0,64.5,Near-Ready,Data Analyst
+STU1284,ISE,7.67,85.3,68.2,0,1,3,5,1,1,53.8,36.0,70.5,5.9,1,1,55.7,Near-Ready,QA Specialist
+STU1285,CSE,7.54,80.1,70.6,0,0,2,1,1,0,59.0,46.5,81.3,8.0,2,0,57.1,Near-Ready,QA Specialist
+STU1286,ISE,6.28,87.4,100.0,0,0,2,3,0,1,46.3,46.1,61.3,5.6,0,1,25.8,Needs Training,QA Specialist
+STU1287,ISE,8.17,97.2,89.2,2,1,4,2,0,0,57.6,81.8,70.1,5.9,2,0,33.6,Needs Training,QA Specialist
+STU1288,CSE,8.08,80.9,65.8,2,0,4,2,1,0,65.4,25.5,86.8,8.6,0,1,44.4,Needs Training,QA Specialist
+STU1289,ISE,9.45,74.2,66.1,3,2,1,1,2,0,60.7,34.3,71.6,5.4,0,0,50.9,Near-Ready,QA Specialist
+STU1290,CSE,7.22,90.9,82.3,2,1,4,2,1,0,77.3,68.1,71.7,7.4,0,0,52.7,Near-Ready,Data Analyst
+STU1291,CSE,7.7,81.0,82.9,2,3,1,3,1,0,67.2,64.1,52.1,3.9,0,1,51.5,Near-Ready,Cloud/DevOps Engineer
+STU1292,MECH,7.72,64.6,82.9,2,1,5,5,0,0,100.0,53.7,79.4,5.1,0,1,38.6,Needs Training,Data Analyst
+STU1293,ISE,8.92,88.8,75.7,2,1,1,5,1,0,71.4,96.9,60.6,6.2,1,0,67.1,Near-Ready,Full-Stack Developer
+STU1294,CSE,7.41,77.7,76.9,1,6,4,2,0,0,39.0,71.1,83.4,8.3,0,0,59.7,Near-Ready,Cloud/DevOps Engineer
+STU1295,ISE,7.75,81.3,81.0,2,3,3,3,2,0,61.8,82.0,72.4,5.1,3,0,62.0,Near-Ready,Full-Stack Developer
+STU1296,ECE,8.05,84.7,78.8,3,1,2,0,1,2,63.1,59.1,73.5,5.1,1,1,31.5,Needs Training,QA Specialist
+STU1297,CSE,7.67,83.5,58.0,0,1,2,4,0,0,55.8,50.2,79.3,6.9,1,0,52.1,Near-Ready,QA Specialist
+STU1298,ECE,7.1,87.7,75.9,0,4,1,2,2,1,66.1,50.4,74.5,7.1,0,0,59.0,Near-Ready,Cloud/DevOps Engineer
+STU1299,CSE,7.67,78.5,70.3,1,3,2,6,1,0,55.3,76.7,90.6,4.9,3,0,71.3,Near-Ready,Full-Stack Developer
+STU1300,CSE,8.47,86.1,79.6,1,0,1,2,2,1,70.0,73.9,88.7,5.7,0,1,77.1,Ready,Data Analyst
+STU1301,ISE,6.58,79.9,100.0,0,0,3,4,1,0,36.4,56.1,55.4,8.1,1,0,43.2,Needs Training,QA Specialist
+STU1302,ISE,7.62,87.9,81.3,0,3,1,4,0,2,82.2,68.5,68.0,4.7,2,0,66.3,Near-Ready,Full-Stack Developer
+STU1303,ECE,6.87,86.9,75.2,2,3,1,2,1,0,41.3,77.3,80.0,7.0,1,0,35.0,Needs Training,Cloud/DevOps Engineer
+STU1304,ECE,8.58,74.5,86.3,1,4,2,4,1,0,61.0,49.8,58.7,5.7,0,0,64.1,Near-Ready,Cloud/DevOps Engineer
+STU1305,CIVIL,6.13,90.7,82.3,0,2,5,1,2,1,54.0,53.8,51.2,8.6,1,0,35.7,Needs Training,QA Specialist
+STU1306,ISE,7.0,77.7,81.8,3,1,6,1,0,0,69.6,68.0,60.9,7.4,0,1,28.1,Needs Training,QA Specialist
+STU1307,CSE,7.84,88.5,83.5,0,4,2,3,1,1,62.3,27.8,68.6,7.8,0,1,68.7,Near-Ready,Cloud/DevOps Engineer
+STU1308,ECE,8.91,84.9,96.5,1,2,3,4,1,0,68.8,68.4,21.2,5.7,1,0,54.6,Near-Ready,Full-Stack Developer
+STU1309,CSE,7.44,96.7,67.8,3,1,5,2,1,0,81.7,39.7,56.6,7.7,0,1,42.4,Needs Training,Data Analyst
+STU1310,ISE,7.0,80.2,82.3,1,2,5,2,1,0,76.5,76.9,48.7,7.7,0,0,46.7,Needs Training,Data Analyst
+STU1311,CSE,9.19,79.2,69.7,0,2,1,4,1,0,65.5,98.7,83.8,7.3,0,0,91.4,Ready,Full-Stack Developer
+STU1312,CSE,6.2,81.8,83.0,3,2,3,2,0,2,71.9,47.5,81.2,6.1,4,1,43.4,Needs Training,Data Analyst
+STU1313,CIVIL,5.52,79.6,69.7,0,1,3,1,0,0,94.4,35.7,73.3,6.7,0,0,25.4,Needs Training,Data Analyst
+STU1314,MECH,7.9,88.4,74.2,0,0,1,3,0,0,77.1,56.8,71.2,3.7,0,0,31.3,Needs Training,Data Analyst
+STU1315,ECE,7.05,69.1,75.3,1,3,1,0,0,0,60.6,55.2,76.5,9.1,4,1,45.9,Needs Training,Cloud/DevOps Engineer
+STU1316,ISE,6.58,73.6,86.8,1,4,1,1,1,0,84.2,71.9,58.0,5.6,0,0,63.4,Near-Ready,Data Analyst
+STU1317,CSE,8.14,73.5,86.3,2,6,3,3,2,1,70.9,64.2,85.0,6.0,0,1,92.2,Ready,Data Analyst
+STU1318,CSE,7.72,89.6,66.8,0,4,2,3,1,0,50.6,54.7,71.1,4.5,0,1,62.4,Near-Ready,Cloud/DevOps Engineer
+STU1319,CSE,6.99,95.7,78.5,1,2,1,2,0,0,62.3,61.6,81.0,7.5,0,0,41.7,Needs Training,QA Specialist
+STU1320,ISE,6.35,81.2,71.6,1,1,6,0,2,0,42.9,39.8,80.5,7.3,1,0,40.6,Needs Training,QA Specialist
+STU1321,ECE,8.29,80.6,66.7,2,4,1,4,1,0,30.7,74.9,76.4,6.1,0,0,45.0,Needs Training,Full-Stack Developer
+STU1322,ECE,8.09,82.6,76.0,3,2,1,1,1,0,50.8,89.1,73.8,3.0,1,0,36.4,Needs Training,QA Specialist
+STU1323,CSE,7.41,91.3,75.2,1,3,3,3,2,0,66.8,38.4,72.9,5.4,1,0,63.5,Near-Ready,Cloud/DevOps Engineer
+STU1324,CIVIL,9.16,74.6,99.8,0,2,2,1,1,1,66.9,31.6,69.2,7.2,2,1,57.1,Near-Ready,QA Specialist
+STU1325,ECE,6.54,83.9,81.9,2,3,2,3,2,0,43.8,52.8,75.8,6.9,0,0,39.1,Needs Training,Cloud/DevOps Engineer
+STU1326,ISE,6.13,89.8,65.6,1,0,6,4,1,0,29.3,38.0,72.5,6.4,2,0,24.2,Needs Training,QA Specialist
+STU1327,ECE,6.88,86.0,72.9,0,2,3,2,2,1,87.1,37.0,64.2,5.9,0,0,62.8,Near-Ready,Data Analyst
+STU1328,ISE,7.46,83.5,87.2,0,2,1,2,1,0,66.4,34.8,77.3,4.1,3,0,49.4,Needs Training,QA Specialist
+STU1329,CSE,7.72,90.0,96.8,1,2,3,0,1,0,88.3,56.5,73.4,7.9,3,1,65.6,Near-Ready,Data Analyst
+STU1330,ISE,7.28,60.4,63.7,1,3,4,3,0,1,87.5,52.6,84.5,4.3,1,0,50.9,Near-Ready,Data Analyst
+STU1331,ECE,7.82,87.4,61.1,1,2,1,2,1,0,76.0,66.7,48.3,6.2,0,1,52.6,Near-Ready,Data Analyst
+STU1332,CSE,6.37,76.8,94.8,0,2,2,3,0,0,65.9,49.9,70.4,4.9,1,0,36.8,Needs Training,QA Specialist
+STU1333,CSE,8.8,67.4,81.5,2,3,1,2,1,0,59.0,38.1,61.3,8.0,2,0,53.2,Near-Ready,Cloud/DevOps Engineer
+STU1334,CSE,7.43,86.1,70.2,0,5,3,6,1,0,75.8,59.7,63.8,7.4,2,0,84.5,Ready,Data Analyst
+STU1335,CSE,8.51,93.0,82.8,2,3,5,3,1,0,62.6,40.9,76.7,6.0,1,0,59.4,Near-Ready,Cloud/DevOps Engineer
+STU1336,MECH,7.81,80.9,54.3,1,0,4,1,1,1,56.2,69.2,52.8,7.5,1,0,30.5,Needs Training,QA Specialist
+STU1337,ECE,7.91,89.6,78.0,0,2,2,2,1,0,33.5,30.0,71.6,4.3,0,0,23.4,Needs Training,QA Specialist
+STU1338,ISE,8.01,94.9,81.0,0,3,3,3,2,0,63.8,21.0,70.4,6.4,0,1,58.2,Near-Ready,Cloud/DevOps Engineer
+STU1339,CSE,7.9,92.5,86.3,1,2,3,5,1,0,81.5,31.0,57.4,4.9,2,0,51.1,Near-Ready,Data Analyst
+STU1340,ISE,8.08,95.1,68.9,0,3,5,4,0,0,83.9,52.5,71.9,8.0,1,1,80.1,Ready,Data Analyst
+STU1341,ISE,8.7,87.9,78.8,1,2,1,1,2,2,65.8,54.8,60.9,7.1,1,0,68.7,Near-Ready,QA Specialist
+STU1342,CSE,7.68,82.6,69.7,3,0,4,0,1,0,51.7,62.5,96.4,7.5,1,0,36.8,Needs Training,QA Specialist
+STU1343,ISE,8.14,69.2,80.3,1,2,1,7,0,0,78.5,49.8,84.4,5.7,0,0,63.4,Near-Ready,Data Analyst
+STU1344,ISE,7.42,80.0,69.9,0,1,2,4,2,1,64.8,44.8,70.8,7.6,2,0,71.2,Near-Ready,QA Specialist
+STU1345,ECE,8.8,75.3,74.3,2,2,2,1,0,2,59.5,85.8,64.8,4.8,0,1,44.3,Needs Training,QA Specialist
+STU1346,ECE,6.89,99.4,69.0,0,2,1,1,2,1,43.2,81.0,76.0,5.0,0,0,58.0,Near-Ready,QA Specialist
+STU1347,CSE,9.12,80.6,83.9,1,4,4,5,1,0,96.6,77.8,79.2,6.2,4,0,98.0,Ready,Full-Stack Developer
+STU1348,ISE,7.46,83.0,85.7,0,0,5,7,1,0,76.1,65.6,73.1,5.1,1,0,74.2,Near-Ready,Full-Stack Developer
+STU1349,ECE,6.21,86.4,75.9,0,2,2,2,0,1,77.7,67.0,57.8,7.6,0,0,44.8,Needs Training,Data Analyst
+STU1350,ISE,7.62,82.3,78.3,1,0,4,4,1,1,52.1,45.5,67.5,5.8,1,1,45.3,Needs Training,QA Specialist
+STU1351,MECH,6.89,95.6,65.0,2,0,4,2,2,1,66.2,62.6,70.9,4.9,1,0,29.5,Needs Training,QA Specialist
+STU1352,ECE,8.26,77.0,75.3,0,1,2,1,0,0,63.8,43.1,73.5,4.7,1,1,35.2,Needs Training,QA Specialist
+STU1353,CSE,6.91,83.6,77.5,0,2,2,5,2,1,76.7,41.0,73.8,7.5,0,0,82.2,Ready,Data Analyst
+STU1354,CSE,7.1,76.1,100.0,1,0,3,6,0,0,85.4,30.9,78.8,2.7,5,1,47.5,Needs Training,Data Analyst
+STU1355,ECE,5.8,71.4,68.0,3,1,3,1,1,0,43.5,67.3,86.1,5.0,0,1,9.7,Needs Training,QA Specialist
+STU1356,CSE,7.09,77.1,91.2,3,4,3,2,2,0,48.9,62.9,82.2,8.6,0,0,57.4,Near-Ready,Cloud/DevOps Engineer
+STU1357,ISE,5.32,81.7,87.0,0,3,4,0,1,0,74.7,54.5,77.1,6.0,0,0,40.7,Needs Training,Data Analyst
+STU1358,CIVIL,6.07,78.6,80.5,1,4,5,2,0,1,57.4,52.2,54.9,7.6,1,1,29.4,Needs Training,Cloud/DevOps Engineer
+STU1359,ISE,8.18,76.5,93.8,1,2,4,4,1,0,77.2,27.1,84.2,7.1,2,0,70.7,Near-Ready,Data Analyst
+STU1360,ISE,8.21,70.7,81.3,0,2,4,2,1,0,59.4,64.6,79.8,6.2,0,1,70.9,Near-Ready,QA Specialist
+STU1361,ECE,7.88,81.3,81.5,1,2,2,2,1,0,46.3,54.3,66.9,4.0,0,0,34.3,Needs Training,QA Specialist
+STU1362,ISE,6.63,70.0,77.5,1,1,2,1,2,1,38.6,76.1,70.4,4.5,1,0,36.6,Needs Training,QA Specialist
+STU1363,ISE,7.46,88.1,89.0,0,1,5,3,1,1,72.3,62.6,70.8,4.5,0,1,58.3,Near-Ready,Data Analyst
+STU1364,CIVIL,7.5,82.7,87.9,2,1,2,2,1,0,72.6,72.7,64.7,7.2,0,0,35.5,Needs Training,Data Analyst
+STU1365,ISE,6.46,70.3,72.4,0,1,1,2,1,1,79.6,59.9,49.0,7.5,0,0,45.5,Needs Training,Data Analyst
+STU1366,CIVIL,8.85,79.5,66.1,1,3,2,1,1,0,69.9,63.3,56.6,5.2,0,0,53.0,Near-Ready,Cloud/DevOps Engineer
+STU1367,CIVIL,8.29,76.0,76.2,0,2,4,4,1,2,20.0,76.8,59.1,6.4,1,0,49.3,Needs Training,Full-Stack Developer
+STU1368,CSE,7.3,84.6,70.8,1,2,2,4,1,0,72.6,56.5,46.4,6.5,1,1,61.0,Near-Ready,Data Analyst
+STU1369,CSE,7.52,92.7,77.4,1,2,4,3,2,0,43.1,68.5,56.6,6.6,2,1,63.7,Near-Ready,Full-Stack Developer
+STU1370,CSE,7.69,67.0,89.1,1,0,1,2,0,0,37.0,52.0,83.7,5.4,1,1,37.5,Needs Training,QA Specialist
+STU1371,CSE,5.66,82.9,73.9,0,1,3,6,1,1,35.2,57.6,75.8,9.0,3,0,54.4,Near-Ready,QA Specialist
+STU1372,CSE,7.28,80.7,77.6,1,4,5,2,1,0,33.8,88.7,58.3,7.5,1,0,70.5,Near-Ready,Cloud/DevOps Engineer
+STU1373,ECE,6.89,87.4,78.5,0,2,4,3,1,1,69.2,71.5,61.7,6.6,1,1,67.8,Near-Ready,Full-Stack Developer
+STU1374,CSE,6.6,83.7,85.6,0,4,1,2,1,0,54.0,50.3,84.8,5.7,0,0,60.4,Near-Ready,Cloud/DevOps Engineer
+STU1375,CSE,7.25,76.0,57.8,2,4,2,5,2,3,42.2,67.6,84.5,5.2,2,0,67.0,Near-Ready,Full-Stack Developer
+STU1376,MECH,9.12,79.4,72.5,0,2,2,2,0,1,65.3,37.0,70.8,7.1,0,1,50.3,Near-Ready,QA Specialist
+STU1377,CSE,8.08,75.6,79.9,0,1,7,2,0,0,48.4,56.0,84.1,5.8,5,0,61.0,Near-Ready,QA Specialist
+STU1378,MECH,6.99,90.6,88.8,2,3,2,5,1,1,79.7,42.8,60.8,6.7,0,0,43.9,Needs Training,Data Analyst
+STU1379,CSE,8.02,82.2,73.6,0,3,3,2,0,1,86.8,68.1,72.7,3.7,3,0,62.5,Near-Ready,Data Analyst
+STU1380,CSE,8.76,97.2,61.1,0,1,3,2,1,0,61.7,56.6,52.3,5.7,0,0,55.1,Near-Ready,QA Specialist
+STU1381,ECE,8.33,81.5,83.6,1,1,6,6,1,1,85.7,65.1,65.6,6.3,2,0,66.9,Near-Ready,Full-Stack Developer
+STU1382,ECE,7.55,76.3,72.3,1,4,2,0,0,1,85.6,73.9,70.3,8.0,0,1,53.5,Near-Ready,Data Analyst
+STU1383,MECH,6.92,69.9,67.3,0,1,2,4,1,1,66.3,51.7,49.8,5.1,1,0,47.0,Needs Training,QA Specialist
+STU1384,ECE,8.13,67.6,72.4,2,4,2,0,0,0,91.0,52.4,77.1,4.3,0,0,26.0,Needs Training,Data Analyst
+STU1385,MECH,7.85,69.3,76.3,2,0,1,3,1,0,55.7,59.3,79.1,7.2,0,1,38.7,Needs Training,QA Specialist
+STU1386,CSE,8.31,84.1,72.6,0,3,3,2,0,2,35.7,44.5,82.1,6.4,1,0,48.8,Needs Training,Cloud/DevOps Engineer
+STU1387,CSE,8.07,86.1,58.1,0,3,5,3,1,0,41.7,59.8,98.0,3.9,1,0,59.0,Near-Ready,Cloud/DevOps Engineer
+STU1388,ECE,8.44,69.4,86.1,0,3,4,4,2,0,55.0,60.7,75.0,4.0,4,0,64.3,Near-Ready,Cloud/DevOps Engineer
+STU1389,MECH,7.02,89.2,89.5,3,2,4,2,0,0,73.0,64.1,69.2,5.5,2,1,19.6,Needs Training,Data Analyst
+STU1390,CIVIL,8.69,78.1,83.9,0,1,3,8,1,0,47.7,67.6,50.8,6.4,1,0,66.5,Near-Ready,Full-Stack Developer
+STU1391,ISE,7.68,83.2,67.8,0,0,2,0,1,0,54.9,31.1,74.7,8.6,1,0,43.3,Needs Training,QA Specialist
+STU1392,ISE,9.37,94.9,76.2,0,2,4,6,0,2,46.3,36.9,76.7,4.9,1,0,57.3,Near-Ready,QA Specialist
+STU1393,ECE,6.88,89.2,77.9,1,2,3,3,1,0,55.2,39.0,53.7,7.3,0,0,38.7,Needs Training,QA Specialist
+STU1394,CSE,9.06,79.9,83.4,0,2,3,1,1,1,85.1,61.7,67.1,3.6,3,0,79.9,Ready,Data Analyst
+STU1395,CIVIL,7.68,74.9,84.0,2,3,1,1,2,0,70.4,54.9,70.1,7.0,0,0,41.3,Needs Training,Data Analyst
+STU1396,MECH,6.91,64.8,71.4,1,3,4,2,2,0,56.3,19.2,76.4,8.8,1,0,51.5,Near-Ready,Cloud/DevOps Engineer
+STU1397,ISE,7.06,76.2,78.7,0,1,3,3,1,0,83.3,95.0,80.3,6.7,0,0,74.1,Near-Ready,Full-Stack Developer
+STU1398,ECE,7.21,80.3,82.1,1,2,1,5,2,1,65.4,24.2,63.6,5.5,1,0,53.9,Near-Ready,QA Specialist
+STU1399,ECE,7.88,74.1,91.1,1,1,1,0,1,0,67.0,60.5,72.4,8.3,0,0,39.2,Needs Training,QA Specialist
+STU1400,CSE,7.97,80.9,84.3,0,2,1,1,0,0,82.1,70.1,76.9,7.0,0,0,64.3,Near-Ready,Data Analyst
+STU1401,CIVIL,6.98,82.6,85.1,0,0,2,2,0,1,59.9,47.0,67.8,6.7,2,1,29.4,Needs Training,QA Specialist
+STU1402,ISE,7.48,80.2,78.8,1,1,3,3,2,0,78.7,71.5,64.9,5.0,1,1,69.6,Near-Ready,Full-Stack Developer
+STU1403,MECH,9.43,76.8,90.7,0,1,3,2,1,4,77.7,41.9,78.6,7.0,3,1,70.8,Near-Ready,Data Analyst
+STU1404,CSE,9.05,83.3,81.7,0,2,3,4,1,0,62.8,63.1,67.9,5.5,1,0,75.7,Ready,QA Specialist
+STU1405,MECH,7.89,85.5,70.3,1,1,1,3,1,0,44.1,20.8,55.6,7.0,3,0,24.0,Needs Training,QA Specialist
+STU1406,ISE,7.53,73.3,90.6,0,1,3,2,0,0,65.2,81.1,86.5,6.6,3,0,47.7,Needs Training,QA Specialist
+STU1407,CSE,7.61,93.3,84.3,0,2,2,2,1,2,82.1,60.0,57.0,8.1,0,0,76.1,Ready,Data Analyst
+STU1408,CIVIL,8.05,81.2,74.0,0,4,1,3,1,0,77.3,31.3,68.9,5.6,1,0,42.7,Needs Training,Data Analyst
+STU1409,CSE,6.58,82.2,73.7,2,0,1,2,1,2,90.7,71.3,73.9,6.3,0,0,49.3,Needs Training,Data Analyst
+STU1410,CSE,7.27,87.7,80.7,2,1,1,1,1,1,57.6,89.4,75.5,7.7,1,0,54.2,Near-Ready,QA Specialist
+STU1411,CIVIL,6.0,83.9,82.2,0,4,4,3,1,0,76.7,43.3,72.0,6.1,0,0,41.4,Needs Training,Data Analyst
+STU1412,CIVIL,7.86,89.6,79.8,0,2,3,7,1,1,49.9,56.2,34.7,6.5,0,0,48.1,Needs Training,QA Specialist
+STU1413,ISE,8.08,84.3,80.8,0,1,2,3,1,0,68.0,50.7,61.6,5.9,2,0,60.1,Near-Ready,QA Specialist
+STU1414,ECE,7.07,77.1,93.3,1,1,2,2,1,0,81.6,46.1,73.6,6.3,0,0,41.5,Needs Training,Data Analyst
+STU1415,ISE,8.92,84.9,87.6,2,3,3,5,1,2,78.6,44.2,68.7,7.5,2,0,77.1,Ready,Data Analyst
+STU1416,CSE,6.4,72.9,79.7,3,1,2,1,2,0,66.5,48.4,76.1,9.3,3,1,57.9,Near-Ready,QA Specialist
+STU1417,CSE,6.18,82.9,86.5,0,3,4,1,1,0,61.0,49.3,82.3,4.0,1,0,47.0,Needs Training,Cloud/DevOps Engineer
+STU1418,ECE,7.7,81.7,68.7,0,3,2,1,0,0,50.1,53.6,76.1,4.6,0,0,35.4,Needs Training,Cloud/DevOps Engineer
+STU1419,ECE,8.44,80.3,81.6,1,2,3,4,0,0,61.6,52.3,61.3,6.3,1,1,43.9,Needs Training,QA Specialist
+STU1420,ECE,9.02,81.0,94.3,1,2,5,2,0,0,45.3,73.7,63.5,6.6,2,0,48.6,Needs Training,QA Specialist
+STU1421,ECE,7.09,66.9,76.0,2,4,5,3,0,0,59.9,72.1,89.6,6.2,1,0,45.2,Needs Training,Full-Stack Developer
+STU1422,CSE,8.47,77.6,70.4,0,1,2,3,0,0,37.9,32.4,67.9,5.7,2,0,42.1,Needs Training,QA Specialist
+STU1423,ISE,7.47,82.7,72.1,2,1,1,2,1,0,45.2,49.3,68.9,4.7,2,0,33.3,Needs Training,QA Specialist
+STU1424,CSE,7.34,83.3,68.2,1,2,1,0,1,1,77.8,82.5,76.1,5.6,0,0,56.2,Near-Ready,Data Analyst
+STU1425,ISE,8.3,73.8,70.9,3,1,4,1,1,0,76.1,65.3,84.8,7.7,5,0,57.2,Near-Ready,Data Analyst
+STU1426,ISE,8.09,92.1,74.7,0,3,1,2,1,0,60.7,66.0,59.2,6.6,1,0,68.9,Near-Ready,Cloud/DevOps Engineer
+STU1427,MECH,6.08,75.1,65.3,0,3,4,2,0,0,66.0,64.3,64.0,7.5,1,1,43.9,Needs Training,Cloud/DevOps Engineer
+STU1428,ISE,8.83,89.8,78.1,0,4,1,0,1,0,68.0,55.3,50.8,4.7,0,0,59.5,Near-Ready,Cloud/DevOps Engineer
+STU1429,CSE,8.74,85.4,86.1,0,1,5,0,1,2,71.9,59.3,66.4,8.7,4,0,71.1,Near-Ready,Data Analyst
+STU1430,CSE,6.94,76.8,69.8,0,1,1,3,0,0,70.3,52.7,76.8,5.7,2,0,45.9,Needs Training,Data Analyst
+STU1431,ECE,7.86,96.2,91.7,0,1,1,1,0,0,44.9,75.4,65.6,7.2,0,0,41.0,Needs Training,QA Specialist
+STU1432,ECE,7.94,72.5,82.6,0,1,2,6,0,1,28.4,52.9,91.1,6.3,3,1,67.7,Near-Ready,QA Specialist
+STU1433,CSE,7.73,89.4,87.3,3,2,4,3,1,0,49.7,58.0,71.4,5.7,0,0,36.3,Needs Training,QA Specialist
+STU1434,CSE,7.0,90.0,72.1,0,0,1,0,0,2,62.7,73.2,68.8,7.1,0,1,50.8,Near-Ready,QA Specialist
+STU1435,ECE,6.9,76.6,85.7,3,1,4,3,2,2,79.4,54.1,65.8,7.4,2,0,44.1,Needs Training,Data Analyst
+STU1436,CSE,7.48,93.1,68.2,3,2,1,1,0,0,68.5,58.7,53.7,10.0,5,1,41.8,Needs Training,QA Specialist
+STU1437,MECH,8.56,80.0,86.0,3,4,1,3,1,1,73.0,53.6,68.9,7.5,0,0,43.4,Needs Training,Data Analyst
+STU1438,ECE,7.99,84.3,79.5,1,0,3,2,0,1,51.5,58.4,74.3,7.4,0,0,22.6,Needs Training,QA Specialist
+STU1439,CSE,7.17,84.1,83.0,2,0,1,2,0,0,63.9,54.2,68.6,8.2,1,1,43.5,Needs Training,QA Specialist
+STU1440,CSE,8.19,80.9,67.4,1,1,4,1,0,0,66.0,50.4,72.8,7.3,1,1,37.7,Needs Training,QA Specialist
+STU1441,CIVIL,4.94,88.5,69.9,2,1,3,5,0,0,53.7,47.3,62.0,6.4,0,0,2.0,Needs Training,QA Specialist
+STU1442,ISE,8.53,88.3,83.4,0,4,2,2,0,0,49.0,56.9,55.1,7.0,0,1,53.1,Near-Ready,Cloud/DevOps Engineer
+STU1443,ISE,5.93,68.0,69.5,3,2,4,0,0,1,61.6,78.3,68.7,7.8,3,0,21.5,Needs Training,QA Specialist
+STU1444,MECH,7.17,92.4,82.2,0,2,7,3,0,1,74.9,71.2,72.6,8.6,2,0,60.6,Near-Ready,Full-Stack Developer
+STU1445,CIVIL,6.49,68.7,65.7,0,2,4,2,2,0,51.4,31.6,68.0,4.2,1,0,30.0,Needs Training,QA Specialist
+STU1446,CIVIL,6.33,90.3,85.6,2,5,4,4,1,0,61.9,52.3,72.4,3.7,3,1,32.5,Needs Training,Cloud/DevOps Engineer
+STU1447,ECE,8.54,91.0,66.9,1,3,3,2,0,1,85.3,48.5,79.3,8.5,0,1,57.9,Near-Ready,Data Analyst
+STU1448,ISE,7.08,73.3,83.0,0,4,3,4,1,3,57.2,31.9,79.3,5.3,1,0,59.4,Near-Ready,Cloud/DevOps Engineer
+STU1449,CSE,7.81,78.7,83.6,2,3,2,5,0,3,65.1,65.0,80.3,4.0,3,0,60.4,Near-Ready,Full-Stack Developer
+STU1450,ECE,7.46,73.2,71.7,0,0,2,1,0,1,63.4,58.3,82.1,3.9,0,0,31.0,Needs Training,QA Specialist
+STU1451,ISE,7.93,80.3,83.2,2,3,3,4,0,1,62.2,96.4,76.0,9.2,0,0,74.1,Near-Ready,Full-Stack Developer
+STU1452,ISE,7.57,79.5,80.3,0,2,3,1,1,0,90.0,54.0,74.3,7.8,1,0,55.2,Near-Ready,Data Analyst
+STU1453,CIVIL,6.35,88.2,73.2,0,3,2,3,2,0,69.6,46.0,93.3,5.3,3,0,52.9,Near-Ready,Cloud/DevOps Engineer
+STU1454,CSE,8.4,92.5,68.9,2,3,3,2,1,0,41.4,44.3,79.4,5.4,0,0,42.6,Needs Training,Cloud/DevOps Engineer
+STU1455,ISE,7.06,93.2,60.3,0,1,3,4,1,0,87.9,51.9,59.9,6.6,0,0,63.2,Near-Ready,Data Analyst
+STU1456,CSE,6.1,77.5,81.1,0,1,3,1,0,1,69.1,70.6,47.6,7.8,3,0,47.9,Needs Training,QA Specialist
+STU1457,ISE,7.11,80.3,63.9,0,4,4,5,1,0,59.4,72.7,67.1,6.1,1,1,78.5,Ready,Full-Stack Developer
+STU1458,CSE,8.85,68.5,78.9,0,0,3,3,0,0,85.2,100.0,77.5,5.3,0,0,73.1,Near-Ready,Full-Stack Developer
+STU1459,CSE,8.27,75.6,75.6,3,2,8,1,0,0,53.3,38.3,81.5,8.2,1,0,27.0,Needs Training,QA Specialist
+STU1460,CSE,7.19,89.7,84.1,0,3,3,1,1,0,90.7,61.6,55.0,6.5,0,0,69.5,Near-Ready,Data Analyst
+STU1461,ECE,7.19,94.9,75.3,2,1,2,3,1,0,66.4,47.7,78.8,6.2,1,0,38.6,Needs Training,QA Specialist
+STU1462,ECE,7.21,72.1,75.0,0,0,4,4,1,0,80.1,66.3,83.6,7.4,2,0,66.1,Near-Ready,Full-Stack Developer
+STU1463,ISE,9.37,77.3,84.6,1,3,1,2,0,1,100.0,84.9,77.3,3.3,2,0,79.3,Ready,Data Analyst
+STU1464,CIVIL,7.84,81.8,81.0,0,2,4,1,1,0,67.7,75.5,75.0,7.2,2,1,58.9,Near-Ready,QA Specialist
+STU1465,ISE,7.89,84.2,80.8,2,1,2,2,1,0,63.5,38.3,68.4,7.1,4,0,51.3,Near-Ready,QA Specialist
+STU1466,CSE,8.43,75.5,82.2,0,2,1,6,2,1,49.0,72.3,64.5,4.4,1,0,85.1,Ready,Full-Stack Developer
+STU1467,MECH,7.71,85.4,64.2,0,1,2,3,0,0,63.2,22.0,79.4,3.6,2,0,23.9,Needs Training,QA Specialist
+STU1468,CSE,7.27,78.2,84.8,3,0,1,4,0,0,49.5,17.2,77.0,5.7,0,0,11.8,Needs Training,QA Specialist
+STU1469,CIVIL,7.32,81.9,83.5,0,2,1,0,1,0,62.2,55.5,66.1,6.8,2,1,41.1,Needs Training,QA Specialist
+STU1470,CSE,7.44,86.4,68.8,0,0,4,3,1,0,100.0,71.0,100.0,6.9,2,1,79.3,Ready,Full-Stack Developer
+STU1471,CIVIL,7.47,82.1,75.8,0,3,3,2,0,0,66.8,66.3,51.9,9.1,1,0,51.3,Near-Ready,Cloud/DevOps Engineer
+STU1472,CSE,8.15,78.5,77.6,0,2,2,4,0,0,56.7,94.3,67.2,6.8,1,0,71.4,Near-Ready,Full-Stack Developer
+STU1473,MECH,7.55,81.1,76.8,0,4,3,0,0,0,61.9,62.0,60.7,4.4,2,1,39.9,Needs Training,Cloud/DevOps Engineer
+STU1474,ISE,8.16,81.3,81.0,3,1,3,3,0,0,58.8,58.1,74.6,6.1,0,0,31.3,Needs Training,QA Specialist
+STU1475,CIVIL,7.43,79.0,90.9,0,0,3,2,2,2,80.7,80.8,46.6,4.6,0,1,69.7,Near-Ready,Data Analyst
+STU1476,CSE,7.57,79.9,87.7,0,0,5,1,1,1,63.6,53.3,85.2,6.2,1,1,53.2,Near-Ready,QA Specialist
+STU1477,ISE,5.7,94.8,66.2,0,4,4,3,0,1,89.1,67.0,82.1,8.6,1,0,60.1,Near-Ready,Full-Stack Developer
+STU1478,CIVIL,8.32,86.5,83.6,1,0,1,2,1,1,60.3,68.1,73.2,7.2,1,1,38.8,Needs Training,QA Specialist
+STU1479,ISE,7.81,79.6,90.0,0,5,2,3,0,0,61.2,42.5,66.3,5.4,1,1,58.5,Near-Ready,Cloud/DevOps Engineer
+STU1480,ECE,8.4,87.6,81.5,0,0,3,2,0,0,51.5,67.0,78.6,7.4,0,1,48.8,Needs Training,QA Specialist
+STU1481,ECE,4.89,79.3,87.8,0,3,3,2,0,0,59.2,99.3,73.9,5.3,1,0,34.8,Needs Training,Cloud/DevOps Engineer
+STU1482,ISE,9.38,91.4,96.1,0,2,5,4,0,0,39.0,80.5,81.4,2.4,2,0,57.6,Near-Ready,Full-Stack Developer
+STU1483,ECE,7.37,85.0,87.2,0,1,2,3,2,0,33.1,44.9,68.5,4.6,1,0,43.4,Needs Training,QA Specialist
+STU1484,ISE,8.5,81.1,80.2,0,1,3,3,0,1,74.4,100.0,67.8,7.2,1,0,70.0,Near-Ready,Full-Stack Developer
+STU1485,CIVIL,6.56,85.6,87.4,1,1,4,6,1,0,38.8,72.4,82.9,7.7,0,0,39.6,Needs Training,Full-Stack Developer
+STU1486,CSE,8.05,69.4,79.3,0,2,2,2,1,0,71.1,67.6,77.6,9.1,1,0,81.5,Ready,Data Analyst
+STU1487,CSE,6.55,73.0,78.2,0,3,2,5,1,0,57.5,58.3,67.9,7.0,2,0,70.1,Near-Ready,Cloud/DevOps Engineer
+STU1488,CIVIL,6.94,72.4,74.8,3,2,1,3,1,0,79.1,72.3,74.4,8.5,0,0,38.2,Needs Training,Full-Stack Developer
+STU1489,MECH,9.22,83.1,92.1,0,3,3,0,1,1,39.1,62.0,72.2,7.4,1,0,59.8,Near-Ready,Cloud/DevOps Engineer
+STU1490,ISE,7.33,95.9,70.6,0,3,4,1,2,0,74.0,60.4,75.6,7.9,1,0,74.5,Near-Ready,Data Analyst
+STU1491,ECE,7.7,99.9,91.8,1,1,6,2,2,1,70.0,57.6,85.2,8.2,0,1,64.1,Near-Ready,Data Analyst
+STU1492,CSE,8.28,87.1,82.5,1,2,2,4,1,1,70.4,77.5,65.8,7.2,2,0,72.8,Near-Ready,Full-Stack Developer
+STU1493,CSE,7.95,86.0,65.4,0,2,5,2,1,0,81.9,75.5,62.3,8.1,1,0,73.8,Near-Ready,Data Analyst
+STU1494,ISE,7.64,67.6,81.3,1,2,4,6,2,0,66.1,57.3,73.3,5.5,0,1,70.4,Near-Ready,QA Specialist
+STU1495,ISE,7.83,77.7,59.1,0,4,7,3,1,0,28.3,32.7,63.6,2.9,0,0,45.1,Needs Training,Cloud/DevOps Engineer
+STU1496,ISE,9.66,75.7,83.6,0,1,4,4,2,0,71.7,60.6,59.1,7.5,2,0,89.4,Ready,Data Analyst
+STU1497,CSE,7.45,77.0,86.0,3,0,3,7,1,2,69.8,47.1,81.9,7.1,0,1,60.2,Near-Ready,QA Specialist
+STU1498,CIVIL,7.68,80.7,72.7,1,1,2,3,0,1,61.3,51.5,66.6,5.2,0,1,21.4,Needs Training,QA Specialist
+STU1499,CIVIL,8.45,78.2,79.1,0,2,5,3,2,1,52.4,57.8,47.6,4.6,1,0,59.1,Near-Ready,QA Specialist
+STU1500,ECE,8.49,66.2,95.6,0,0,6,1,1,1,59.6,40.9,80.2,6.7,1,1,49.7,Needs Training,QA Specialist
+STU1501,ISE,8.57,88.0,73.4,0,1,2,3,1,1,86.9,31.0,64.7,7.6,1,1,65.5,Near-Ready,Data Analyst
+STU1502,CSE,8.07,73.4,68.5,3,0,2,2,2,0,51.2,65.3,76.9,7.3,0,0,44.4,Needs Training,QA Specialist
+STU1503,MECH,6.47,83.9,91.3,0,2,2,4,1,0,38.9,60.5,83.0,5.0,0,0,48.4,Needs Training,QA Specialist
+STU1504,ECE,8.97,98.6,95.7,1,2,1,4,1,0,43.0,59.8,72.3,5.3,0,0,49.4,Needs Training,QA Specialist
+STU1505,CSE,6.47,74.6,78.0,3,3,4,1,1,0,64.5,69.2,45.6,7.5,0,0,32.7,Needs Training,Cloud/DevOps Engineer
+STU1506,CIVIL,7.77,61.8,87.1,0,0,5,4,1,2,90.1,48.1,46.4,6.6,0,0,46.3,Needs Training,Data Analyst
+STU1507,MECH,6.82,79.7,90.1,1,5,5,4,0,0,98.1,66.0,61.9,8.1,2,1,61.0,Near-Ready,Full-Stack Developer
+STU1508,CIVIL,7.44,90.8,71.3,0,5,5,2,0,1,74.8,84.1,69.3,6.0,1,0,51.0,Near-Ready,Data Analyst
+STU1509,ECE,7.8,97.7,73.6,2,1,3,5,2,0,50.3,55.4,84.4,7.6,1,0,55.5,Near-Ready,QA Specialist
+STU1510,ECE,7.79,72.2,89.1,1,4,5,1,1,2,51.9,94.2,73.5,6.4,1,0,67.8,Near-Ready,Cloud/DevOps Engineer
+STU1511,ISE,7.88,86.0,93.2,1,2,3,3,0,0,78.1,60.9,100.0,5.4,0,0,54.4,Near-Ready,Data Analyst
+STU1512,CIVIL,8.95,78.3,83.1,3,3,1,1,1,1,85.0,44.7,52.1,7.9,1,0,32.2,Needs Training,Data Analyst
+STU1513,MECH,7.91,81.2,70.1,1,2,2,2,1,1,55.4,75.3,71.5,5.0,0,0,40.6,Needs Training,QA Specialist
+STU1514,CSE,7.28,100.0,95.9,1,3,2,2,2,1,86.4,58.0,64.7,6.6,0,0,68.1,Near-Ready,Data Analyst
+STU1515,CSE,8.37,70.0,73.2,0,2,3,1,1,1,61.6,78.9,72.8,6.8,0,1,75.2,Ready,QA Specialist
+STU1516,ISE,8.57,84.0,75.0,0,2,3,0,1,0,75.7,67.4,91.0,6.3,0,0,72.8,Near-Ready,Data Analyst
+STU1517,MECH,6.4,85.7,81.1,0,2,4,1,2,1,82.2,54.1,91.8,8.0,0,0,55.8,Near-Ready,Data Analyst
+STU1518,CIVIL,8.04,90.7,92.0,0,2,4,3,1,0,42.8,87.4,70.7,7.4,0,0,51.7,Near-Ready,Full-Stack Developer
+STU1519,CSE,8.13,82.8,85.7,0,0,3,5,0,1,71.8,51.0,80.3,7.2,1,0,72.3,Near-Ready,Data Analyst
+STU1520,ISE,7.23,84.5,81.7,0,4,2,3,1,1,86.4,21.0,72.6,6.6,0,0,66.5,Near-Ready,Data Analyst
+STU1521,ISE,8.74,78.9,82.2,3,4,2,4,2,0,56.6,75.9,57.1,9.3,2,0,78.2,Ready,Full-Stack Developer
+STU1522,CIVIL,7.36,84.2,78.4,0,1,4,1,1,1,49.2,66.3,70.2,8.7,0,1,53.9,Near-Ready,QA Specialist
+STU1523,MECH,7.61,79.3,83.0,3,3,3,1,0,1,72.4,83.1,63.9,7.9,1,0,34.9,Needs Training,Data Analyst
+STU1524,MECH,7.34,87.0,55.2,0,0,1,3,1,1,67.0,44.1,69.2,7.6,1,0,33.0,Needs Training,QA Specialist
+STU1525,ISE,7.51,79.0,75.3,0,2,4,5,0,0,60.1,55.6,59.8,5.6,3,0,59.0,Near-Ready,QA Specialist
+STU1526,ISE,6.51,85.0,80.2,0,0,3,6,0,1,65.0,53.5,71.9,6.4,1,1,44.2,Needs Training,QA Specialist
+STU1527,CSE,6.2,81.8,67.6,0,3,2,3,2,1,39.9,76.8,73.7,7.5,2,0,74.5,Near-Ready,Full-Stack Developer
+STU1528,CSE,8.94,91.0,81.5,3,2,1,1,1,2,71.1,71.7,78.5,8.1,1,1,58.6,Near-Ready,Data Analyst
+STU1529,MECH,6.74,81.6,76.2,0,1,3,2,1,0,88.9,63.9,73.7,7.8,1,0,47.7,Needs Training,Data Analyst
+STU1530,MECH,6.61,67.8,93.8,0,0,3,1,0,0,54.3,64.0,89.6,7.4,1,0,24.7,Needs Training,QA Specialist
+STU1531,CIVIL,5.56,92.1,92.2,0,0,2,2,1,0,52.6,39.3,96.3,9.5,0,1,25.2,Needs Training,QA Specialist
+STU1532,CIVIL,6.92,74.8,73.8,0,4,1,1,1,0,67.6,73.8,65.1,6.3,4,1,54.8,Near-Ready,Cloud/DevOps Engineer
+STU1533,ISE,6.31,76.8,76.6,0,2,3,3,0,0,100.0,74.2,81.6,8.0,0,0,66.6,Near-Ready,Full-Stack Developer
+STU1534,ECE,8.98,77.2,77.3,3,2,5,0,1,0,81.5,100.0,95.4,7.8,3,0,59.5,Near-Ready,Data Analyst
+STU1535,CIVIL,8.41,93.0,73.9,0,3,4,3,1,0,63.6,68.5,82.0,7.2,1,0,64.2,Near-Ready,Full-Stack Developer
+STU1536,MECH,6.88,64.9,79.8,0,5,3,4,1,0,65.6,71.4,78.6,7.2,0,0,58.3,Near-Ready,Full-Stack Developer
+STU1537,CSE,9.53,100.0,71.2,3,3,4,3,1,1,83.0,68.6,48.1,7.2,3,1,75.4,Ready,Full-Stack Developer
+STU1538,ISE,8.38,90.4,67.8,0,0,6,1,1,0,51.4,47.5,63.3,5.4,0,0,43.9,Needs Training,QA Specialist
+STU1539,CSE,7.21,83.8,83.6,2,0,4,1,1,1,74.2,82.5,65.1,7.1,2,0,45.1,Needs Training,Data Analyst
+STU1540,CIVIL,5.25,81.6,83.7,0,2,2,4,2,1,48.2,59.0,86.6,7.6,0,1,42.0,Needs Training,QA Specialist
+STU1541,ECE,9.56,84.3,70.8,0,2,2,2,2,0,78.9,56.5,61.2,7.0,3,0,83.5,Ready,Data Analyst
+STU1542,CSE,6.25,86.2,86.1,0,2,2,2,1,1,60.6,57.6,69.0,3.7,0,0,51.2,Near-Ready,QA Specialist
+STU1543,ECE,6.02,87.2,72.3,0,3,2,1,1,0,68.0,58.8,80.1,4.1,1,1,44.4,Needs Training,Cloud/DevOps Engineer
+STU1544,ECE,8.42,86.4,80.3,0,0,2,2,1,1,59.6,51.2,60.7,5.3,1,0,44.0,Needs Training,QA Specialist
+STU1545,ISE,9.7,82.7,85.4,0,0,2,2,0,0,75.5,63.9,73.3,6.3,1,0,62.2,Near-Ready,Data Analyst
+STU1546,CSE,8.75,80.4,77.7,3,3,2,3,1,0,62.4,58.3,71.8,5.4,0,0,51.3,Near-Ready,Cloud/DevOps Engineer
+STU1547,ECE,8.01,80.8,82.1,1,2,1,2,0,0,97.4,56.7,80.5,7.5,2,0,55.5,Near-Ready,Data Analyst
+STU1548,ISE,8.04,80.4,73.4,0,3,2,2,0,0,86.3,68.8,77.9,8.3,0,0,55.6,Near-Ready,Data Analyst
+STU1549,ECE,8.27,91.1,76.2,0,1,1,4,0,1,45.4,61.4,77.5,8.5,1,0,48.7,Needs Training,QA Specialist
+STU1550,ISE,8.18,86.7,76.1,2,3,4,2,1,0,67.9,50.0,72.4,7.0,1,1,52.5,Near-Ready,Cloud/DevOps Engineer
+STU1551,MECH,7.75,58.5,71.3,0,3,1,4,2,0,76.0,46.3,49.9,8.1,3,1,74.4,Near-Ready,Data Analyst
+STU1552,ISE,7.59,87.2,76.4,1,1,4,0,0,4,58.1,61.8,71.7,5.7,2,1,47.5,Needs Training,QA Specialist
+STU1553,ISE,7.44,83.6,64.1,0,3,2,0,1,2,83.2,46.6,70.7,6.3,1,0,64.2,Near-Ready,Data Analyst
+STU1554,MECH,6.82,81.9,73.6,1,4,1,1,1,0,81.4,45.3,79.2,4.7,0,1,42.0,Needs Training,Data Analyst
+STU1555,ISE,7.25,78.9,75.4,2,2,4,3,0,1,63.7,45.5,64.9,8.3,1,0,31.7,Needs Training,QA Specialist
+STU1556,CSE,5.98,91.0,75.7,0,1,4,5,1,0,79.7,64.6,70.5,9.4,0,0,73.8,Near-Ready,Data Analyst
+STU1557,CSE,7.41,89.6,75.8,1,4,4,1,2,0,28.8,81.5,70.9,6.0,0,1,71.1,Near-Ready,Cloud/DevOps Engineer
+STU1558,ECE,6.61,75.8,77.4,0,1,2,2,0,1,85.4,66.3,61.4,3.2,0,0,27.6,Needs Training,Data Analyst
+STU1559,ECE,6.51,85.3,82.3,0,1,2,2,2,1,78.3,76.0,56.2,5.1,0,0,56.6,Near-Ready,Data Analyst
+STU1560,ECE,7.66,74.2,85.9,1,3,2,0,1,3,48.7,58.7,74.6,5.5,0,1,45.0,Needs Training,Cloud/DevOps Engineer
+STU1561,CSE,8.75,71.0,72.2,2,1,2,0,2,0,68.8,62.6,82.1,4.5,1,0,56.6,Near-Ready,QA Specialist
+STU1562,CSE,8.33,77.0,67.2,3,4,2,0,1,0,34.6,89.8,62.5,5.0,1,0,48.8,Needs Training,Cloud/DevOps Engineer
+STU1563,CSE,6.09,88.9,68.6,1,3,5,1,0,2,53.5,74.9,67.4,6.8,1,0,53.5,Near-Ready,Cloud/DevOps Engineer
+STU1564,ISE,6.61,89.6,73.6,0,0,1,2,0,0,81.4,76.9,80.0,7.5,3,1,61.4,Near-Ready,Data Analyst
+STU1565,ISE,8.35,86.1,74.8,1,2,1,1,0,0,64.8,55.2,81.1,3.4,0,0,39.1,Needs Training,QA Specialist
+STU1566,ISE,6.62,87.8,71.1,1,3,5,4,2,0,64.0,59.9,72.8,5.7,1,0,60.1,Near-Ready,Cloud/DevOps Engineer
+STU1567,ISE,7.3,86.1,66.3,1,2,3,6,1,0,65.7,67.3,75.0,6.6,0,0,63.8,Near-Ready,Full-Stack Developer
+STU1568,CIVIL,8.0,76.9,73.9,0,1,2,1,2,0,63.9,49.1,76.4,4.9,0,0,49.3,Needs Training,QA Specialist
+STU1569,CSE,6.63,85.5,79.6,3,4,4,3,1,0,79.8,17.5,78.5,6.9,1,1,44.1,Needs Training,Data Analyst
+STU1570,ISE,7.59,88.4,83.4,1,1,2,2,1,1,55.7,67.1,57.1,6.3,2,0,45.1,Needs Training,QA Specialist
+STU1571,ECE,6.3,88.0,73.0,0,1,3,1,1,0,71.3,77.3,93.0,5.8,3,0,42.7,Needs Training,Data Analyst
+STU1572,ISE,6.96,91.5,74.3,3,0,3,4,2,1,47.8,61.0,73.3,5.2,2,0,42.1,Needs Training,QA Specialist
+STU1573,ECE,7.79,87.7,69.7,0,3,4,1,2,0,76.1,49.3,78.8,6.9,0,1,70.5,Near-Ready,Data Analyst
+STU1574,MECH,6.07,84.8,77.7,0,0,4,0,0,0,60.2,54.0,60.9,5.4,0,0,5.0,Needs Training,QA Specialist
+STU1575,CIVIL,7.9,90.6,70.4,1,2,2,3,1,0,64.4,23.5,67.8,3.9,0,0,29.8,Needs Training,QA Specialist
+STU1576,CSE,7.48,81.8,83.2,3,1,2,1,0,0,59.6,54.0,74.5,6.5,2,0,23.8,Needs Training,QA Specialist
+STU1577,CIVIL,8.0,74.9,61.9,1,1,1,2,1,0,61.5,39.9,48.3,4.6,2,0,23.9,Needs Training,QA Specialist
+STU1578,ISE,7.7,80.7,74.8,0,2,6,4,1,0,49.9,47.4,59.2,4.0,0,1,52.8,Near-Ready,QA Specialist
+STU1579,CSE,8.73,76.0,80.7,1,4,4,3,0,0,69.9,39.0,61.3,6.7,3,1,64.1,Near-Ready,Cloud/DevOps Engineer
+STU1580,ISE,7.61,76.6,79.7,0,4,3,2,2,0,73.3,36.9,54.7,6.3,1,1,72.9,Near-Ready,Data Analyst
+STU1581,CIVIL,7.11,80.8,100.0,1,3,2,5,0,1,45.0,41.9,71.3,5.2,2,1,38.3,Needs Training,Cloud/DevOps Engineer
+STU1582,ISE,7.61,75.7,81.1,1,4,2,2,1,1,56.1,71.4,69.1,6.8,0,1,59.4,Near-Ready,Cloud/DevOps Engineer
+STU1583,CSE,7.99,79.5,69.0,2,1,2,1,1,0,65.5,50.8,87.1,7.1,0,0,48.0,Needs Training,QA Specialist
+STU1584,ECE,7.54,66.9,77.1,3,2,5,4,2,1,56.0,40.1,56.6,6.9,1,1,45.6,Needs Training,QA Specialist
+STU1585,CSE,7.54,83.7,62.0,1,1,1,4,1,0,61.7,73.6,72.8,6.8,0,0,60.5,Near-Ready,Full-Stack Developer
+STU1586,CSE,6.87,82.0,77.3,0,1,3,4,2,1,89.2,62.3,59.4,4.1,1,0,75.2,Ready,Data Analyst
+STU1587,CSE,6.9,75.5,70.5,3,4,1,5,0,2,49.7,17.5,49.4,8.4,3,0,36.6,Needs Training,Cloud/DevOps Engineer
+STU1588,CSE,6.24,87.3,86.2,0,2,1,3,2,0,30.3,77.9,77.1,7.3,0,1,68.2,Near-Ready,Full-Stack Developer
+STU1589,CSE,9.07,89.5,73.1,3,0,7,0,1,0,56.0,61.3,78.0,5.1,1,0,39.6,Needs Training,QA Specialist
+STU1590,CSE,6.38,69.1,76.9,0,3,6,0,0,3,60.1,73.9,76.6,6.5,0,1,53.5,Near-Ready,Cloud/DevOps Engineer
+STU1591,ECE,6.88,75.9,72.3,1,1,1,4,0,1,57.7,55.9,54.2,6.8,0,0,32.3,Needs Training,QA Specialist
+STU1592,CSE,6.85,75.8,93.6,0,2,5,7,0,0,69.0,88.9,71.0,6.4,2,0,71.6,Near-Ready,Full-Stack Developer
+STU1593,CSE,8.31,74.5,75.1,0,2,3,1,1,1,49.6,53.1,77.2,9.2,1,0,66.7,Near-Ready,QA Specialist
+STU1594,MECH,7.23,88.6,94.5,0,0,2,0,1,1,47.4,12.6,81.4,3.6,2,0,13.1,Needs Training,QA Specialist
+STU1595,ISE,8.62,80.4,85.3,1,2,3,1,1,1,54.9,44.0,77.5,4.3,1,0,50.0,Near-Ready,QA Specialist
+STU1596,ECE,6.89,79.9,82.3,0,5,3,1,0,0,55.2,69.0,81.6,3.1,0,0,40.0,Needs Training,Cloud/DevOps Engineer
+STU1597,CSE,7.75,66.0,81.3,2,2,4,3,2,0,96.8,62.9,82.8,6.6,1,1,79.8,Ready,Data Analyst
+STU1598,CSE,6.75,87.1,81.5,3,3,6,1,1,0,88.3,57.8,71.3,7.3,0,0,43.3,Needs Training,Data Analyst
+STU1599,CSE,9.43,72.1,60.7,1,0,3,2,2,0,40.0,42.2,76.0,7.0,2,0,53.8,Near-Ready,QA Specialist
+STU1600,CSE,6.43,82.5,75.5,0,2,3,2,2,1,36.1,60.3,82.0,6.1,2,0,60.5,Near-Ready,QA Specialist
+STU1601,CSE,7.78,84.2,85.6,3,1,5,0,2,0,63.7,59.7,74.7,7.1,2,0,47.2,Needs Training,QA Specialist
+STU1602,CSE,8.07,92.9,77.6,0,3,1,6,1,0,93.7,59.6,84.4,6.1,0,0,88.5,Ready,Data Analyst
+STU1603,CSE,7.87,71.5,65.4,1,2,5,1,0,0,75.0,69.7,80.5,7.6,1,0,52.4,Near-Ready,Data Analyst
+STU1604,CSE,7.33,57.8,77.5,0,1,2,8,1,2,64.5,63.3,62.4,8.2,0,0,73.7,Near-Ready,QA Specialist
+STU1605,ISE,7.38,83.5,93.3,1,2,1,3,0,0,58.2,55.5,54.3,5.1,1,0,39.1,Needs Training,QA Specialist
+STU1606,CSE,7.54,96.4,89.2,3,1,4,3,0,1,81.2,42.0,70.2,6.1,2,1,38.1,Needs Training,Data Analyst
+STU1607,ISE,7.37,91.9,77.4,0,2,4,0,1,0,67.7,84.5,55.8,6.3,2,1,63.5,Near-Ready,QA Specialist
+STU1608,ISE,8.37,83.7,86.6,1,5,5,2,0,0,91.0,95.7,71.0,8.6,0,0,77.2,Ready,Data Analyst
+STU1609,ECE,9.49,78.1,74.7,2,3,2,1,1,0,39.7,91.4,69.9,5.3,1,0,52.2,Near-Ready,Cloud/DevOps Engineer
+STU1610,CSE,7.0,88.5,62.7,2,4,2,1,1,0,71.4,72.6,85.6,8.1,1,0,58.0,Near-Ready,Data Analyst
+STU1611,ECE,6.27,74.2,69.7,1,2,4,2,1,0,56.6,29.8,76.1,4.3,0,0,17.0,Needs Training,QA Specialist
+STU1612,ECE,7.42,85.8,92.1,1,2,4,1,0,1,71.2,27.6,81.7,8.4,0,1,40.2,Needs Training,Data Analyst
+STU1613,CSE,9.82,86.0,75.5,0,0,3,1,0,0,68.8,50.1,64.1,7.8,3,0,59.2,Near-Ready,QA Specialist
+STU1614,MECH,6.78,90.5,75.8,3,2,1,4,0,0,72.6,59.0,88.4,6.3,1,0,24.5,Needs Training,Data Analyst
+STU1615,CIVIL,8.98,100.0,75.3,0,1,1,4,1,0,79.7,58.3,80.7,7.9,1,0,66.4,Near-Ready,Data Analyst
+STU1616,CSE,9.01,85.1,95.1,1,1,1,0,1,0,85.8,63.5,75.1,5.7,1,1,63.4,Near-Ready,Data Analyst
+STU1617,CSE,7.0,77.9,92.6,2,2,1,9,1,1,94.3,34.9,48.3,5.1,2,1,61.0,Near-Ready,Data Analyst
+STU1618,MECH,8.01,81.8,98.0,1,3,4,2,0,1,65.2,88.9,84.1,9.1,2,1,74.9,Near-Ready,Cloud/DevOps Engineer
+STU1619,ECE,8.97,67.8,76.6,1,1,3,2,0,1,56.9,87.1,91.3,5.7,1,0,50.3,Near-Ready,QA Specialist
+STU1620,CSE,7.16,76.4,80.7,2,2,4,1,2,0,46.6,36.4,70.1,7.5,1,0,45.9,Needs Training,QA Specialist
+STU1621,CSE,7.32,78.7,64.4,1,1,3,2,0,1,71.5,26.5,70.4,8.2,1,0,49.9,Needs Training,Data Analyst
+STU1622,ISE,6.98,77.8,91.3,3,2,3,2,2,1,77.5,58.4,63.8,7.7,0,0,52.9,Near-Ready,Data Analyst
+STU1623,ISE,6.59,83.2,67.5,2,1,3,3,1,3,44.8,82.7,50.4,7.4,0,0,41.3,Needs Training,Full-Stack Developer
+STU1624,ECE,6.92,75.4,80.0,0,1,1,0,1,0,82.2,59.4,63.3,7.5,1,0,45.4,Needs Training,Data Analyst
+STU1625,ISE,6.4,91.0,68.1,0,3,6,1,0,3,63.5,64.7,89.9,8.1,0,0,51.2,Near-Ready,Cloud/DevOps Engineer
+STU1626,ISE,7.53,82.0,72.7,0,3,4,2,0,1,46.2,52.1,82.9,7.0,2,1,61.5,Near-Ready,Cloud/DevOps Engineer
+STU1627,ECE,6.81,81.9,70.5,1,1,1,3,0,0,52.3,62.6,60.7,6.4,2,0,32.1,Needs Training,QA Specialist
+STU1628,CSE,7.71,79.4,72.5,2,0,6,2,1,0,50.9,77.0,63.1,4.4,0,0,33.9,Needs Training,QA Specialist
+STU1629,CSE,6.1,83.2,73.1,0,3,1,1,1,0,51.1,67.4,95.6,7.0,2,0,52.8,Near-Ready,Cloud/DevOps Engineer
+STU1630,ECE,7.8,88.6,73.1,0,3,3,3,1,1,73.5,70.4,57.8,8.0,1,0,62.9,Near-Ready,Full-Stack Developer
+STU1631,MECH,8.25,75.1,85.5,1,3,6,1,2,1,78.0,30.1,61.4,4.8,0,0,50.6,Near-Ready,Data Analyst
+STU1632,ISE,5.71,76.7,68.1,1,0,3,4,1,0,90.5,98.5,64.8,6.2,1,0,55.4,Near-Ready,Full-Stack Developer
+STU1633,ISE,7.84,79.6,80.0,0,0,1,7,1,0,54.5,30.3,53.7,7.1,0,0,54.6,Near-Ready,QA Specialist
+STU1634,CSE,8.6,71.2,89.0,0,0,4,1,1,0,70.1,62.8,63.5,8.8,1,0,61.5,Near-Ready,Data Analyst
+STU1635,ISE,6.41,75.4,73.4,2,4,1,2,0,0,55.3,57.3,63.7,4.8,1,0,20.0,Needs Training,Cloud/DevOps Engineer
+STU1636,ISE,9.01,78.2,71.5,3,1,4,5,0,2,65.3,58.1,59.2,7.7,0,0,52.5,Near-Ready,QA Specialist
+STU1637,CSE,7.88,89.0,75.9,3,3,5,3,2,0,42.8,75.7,85.9,6.0,2,0,60.7,Near-Ready,Full-Stack Developer
+STU1638,CSE,6.87,84.1,88.6,0,0,1,3,1,0,48.2,47.3,56.0,5.5,1,0,45.4,Needs Training,QA Specialist
+STU1639,ISE,7.45,83.5,79.7,1,0,2,4,2,1,77.0,52.2,68.3,5.1,1,0,57.1,Near-Ready,Data Analyst
+STU1640,CSE,8.0,88.8,73.2,2,4,5,2,1,0,42.7,39.4,59.5,5.5,0,1,44.0,Needs Training,Cloud/DevOps Engineer
+STU1641,CSE,7.57,80.9,82.4,0,1,8,3,1,0,74.2,80.2,67.5,7.2,1,0,74.3,Near-Ready,Full-Stack Developer
+STU1642,CSE,7.98,85.1,68.1,0,2,5,3,2,1,54.9,64.8,58.9,6.2,0,0,76.6,Ready,QA Specialist
+STU1643,CSE,6.67,81.2,84.1,1,4,4,2,0,0,36.1,71.5,70.9,7.6,2,1,55.0,Near-Ready,Cloud/DevOps Engineer
+STU1644,CSE,7.65,84.1,81.7,2,1,4,5,0,2,26.9,74.6,73.9,4.8,1,1,43.2,Needs Training,Full-Stack Developer
+STU1645,MECH,6.23,77.3,75.2,0,0,4,6,1,0,87.0,95.8,86.8,7.5,1,1,71.6,Near-Ready,Full-Stack Developer
+STU1646,ISE,7.4,62.5,70.5,0,1,3,4,2,2,36.4,92.7,62.9,7.2,1,0,80.1,Ready,Full-Stack Developer
+STU1647,ECE,6.69,80.9,70.0,0,2,2,1,1,1,64.0,65.8,89.4,4.2,2,0,47.4,Needs Training,QA Specialist
+STU1648,ECE,6.84,93.4,82.8,0,1,2,3,0,0,70.3,62.8,60.3,8.8,1,0,42.1,Needs Training,Data Analyst
+STU1649,ISE,8.61,89.4,89.1,1,1,7,1,1,0,45.3,50.4,67.1,7.0,1,0,52.1,Near-Ready,QA Specialist
+STU1650,CSE,8.48,89.7,72.3,1,1,4,3,2,1,56.7,73.4,91.2,7.6,5,1,87.0,Ready,Full-Stack Developer
+STU1651,ISE,8.05,91.9,82.1,1,3,3,1,1,0,72.2,72.7,100.0,8.2,1,0,73.2,Near-Ready,Data Analyst
+STU1652,ISE,6.52,82.7,59.2,2,1,1,3,1,0,69.4,46.9,90.2,8.0,0,1,44.7,Needs Training,QA Specialist
+STU1653,ECE,7.22,83.6,72.7,3,1,1,2,0,1,58.1,73.0,67.3,6.3,2,0,14.3,Needs Training,QA Specialist
+STU1654,ISE,8.59,77.1,77.7,3,3,2,2,0,1,68.6,78.2,76.2,7.6,0,0,55.7,Near-Ready,Cloud/DevOps Engineer
+STU1655,CSE,7.63,79.5,69.8,1,1,2,1,0,0,63.5,39.8,78.2,3.8,1,1,20.9,Needs Training,QA Specialist
+STU1656,CSE,9.59,86.9,69.6,0,2,4,4,0,0,50.4,63.4,74.1,7.1,0,1,63.8,Near-Ready,QA Specialist
+STU1657,ISE,7.85,91.6,72.0,0,0,3,5,0,0,83.0,58.8,57.9,9.1,3,1,72.1,Near-Ready,Data Analyst
+STU1658,ECE,7.67,80.9,80.6,0,1,4,1,1,0,68.1,59.9,72.8,5.5,0,1,52.2,Near-Ready,QA Specialist
+STU1659,ISE,7.22,78.4,76.3,1,3,6,1,0,0,37.4,42.9,63.9,7.9,1,0,28.0,Needs Training,Cloud/DevOps Engineer
+STU1660,ISE,7.62,82.0,57.9,0,1,2,3,2,0,72.8,27.1,58.4,9.2,0,0,63.5,Near-Ready,Data Analyst
+STU1661,CIVIL,7.36,86.8,58.9,1,4,5,4,0,1,55.8,46.4,66.3,7.5,1,1,28.9,Needs Training,Cloud/DevOps Engineer
+STU1662,ECE,8.14,70.4,72.5,1,2,1,4,0,1,60.7,43.9,73.8,8.0,2,0,52.7,Near-Ready,QA Specialist
+STU1663,CSE,8.36,63.6,82.1,2,0,4,4,0,1,65.1,66.4,82.0,4.1,2,0,47.7,Needs Training,Full-Stack Developer
+STU1664,CSE,6.79,77.6,53.3,0,4,2,1,1,1,53.1,66.7,67.0,5.1,1,0,57.7,Near-Ready,Cloud/DevOps Engineer
+STU1665,CSE,6.3,72.2,73.5,2,2,5,1,1,1,92.0,65.6,69.1,8.6,0,0,51.7,Near-Ready,Data Analyst
+STU1666,CSE,5.85,77.9,73.3,1,1,2,3,1,1,42.6,34.9,79.6,7.9,1,0,39.7,Needs Training,QA Specialist
+STU1667,CSE,7.96,80.8,90.5,0,1,4,4,0,0,65.9,39.8,70.9,7.2,1,1,58.6,Near-Ready,QA Specialist
+STU1668,CSE,6.51,78.4,74.5,1,2,2,2,0,0,70.7,48.9,74.6,6.1,0,0,26.9,Needs Training,Data Analyst
+STU1669,CSE,5.56,93.6,81.4,1,1,6,0,1,0,65.6,60.4,70.9,6.9,1,0,45.5,Needs Training,QA Specialist
+STU1670,CSE,7.85,84.6,79.3,0,2,2,1,1,0,62.1,54.0,72.4,9.1,1,1,75.2,Ready,QA Specialist
+STU1671,MECH,9.74,84.4,58.8,0,2,1,2,1,1,59.3,65.6,57.1,6.3,2,0,56.9,Near-Ready,QA Specialist
+STU1672,CSE,7.49,87.0,84.9,0,1,2,3,0,0,53.0,77.6,71.5,7.5,1,1,58.8,Near-Ready,Full-Stack Developer
+STU1673,ISE,8.25,72.9,79.9,3,1,3,0,2,0,52.7,42.0,87.1,7.5,0,0,37.2,Needs Training,QA Specialist
+STU1674,ISE,7.57,90.3,82.6,2,5,2,1,1,1,82.4,42.7,72.0,5.5,2,1,64.4,Near-Ready,Data Analyst
+STU1675,CIVIL,7.41,81.4,100.0,0,1,4,3,1,0,58.4,62.4,60.0,5.6,0,0,25.5,Needs Training,QA Specialist
+STU1676,CSE,8.33,87.4,59.2,0,6,2,4,0,1,97.0,58.5,87.7,8.8,1,0,93.1,Ready,Data Analyst
+STU1677,ISE,7.24,73.4,93.5,0,4,2,3,0,0,75.0,73.4,78.7,7.4,1,1,62.6,Near-Ready,Full-Stack Developer
+STU1678,CIVIL,7.74,69.6,75.4,2,2,4,3,0,0,25.0,60.1,79.2,5.5,1,1,17.5,Needs Training,QA Specialist
+STU1679,MECH,7.79,88.5,80.6,3,1,1,2,2,1,78.2,91.3,78.9,6.0,0,0,45.6,Needs Training,Data Analyst
+STU1680,MECH,6.9,85.0,77.6,0,1,1,3,0,0,64.2,31.4,56.5,5.0,2,1,26.6,Needs Training,QA Specialist
+STU1681,CSE,8.39,74.8,74.2,2,3,4,0,2,0,44.2,75.1,77.8,8.1,1,0,61.0,Near-Ready,Cloud/DevOps Engineer
+STU1682,CSE,7.34,75.0,72.9,2,2,3,4,1,0,84.6,63.6,86.6,6.1,0,1,60.0,Near-Ready,Data Analyst
+STU1683,ECE,6.82,91.0,81.0,1,1,8,3,0,1,58.5,34.7,64.2,6.1,2,0,28.5,Needs Training,QA Specialist
+STU1684,CIVIL,7.98,72.5,64.3,3,4,1,3,1,0,57.2,22.8,46.9,7.8,1,0,25.5,Needs Training,Cloud/DevOps Engineer
+STU1685,ISE,6.69,95.1,84.8,0,2,4,2,1,0,70.6,39.7,74.4,4.0,2,0,48.4,Needs Training,Data Analyst
+STU1686,ISE,7.53,74.8,74.3,1,1,2,2,1,2,82.1,81.8,70.4,6.4,2,0,64.3,Near-Ready,Data Analyst
+STU1687,CSE,7.49,87.1,67.8,1,3,2,0,2,1,66.7,79.7,51.4,6.5,2,0,65.3,Near-Ready,Cloud/DevOps Engineer
+STU1688,ECE,8.48,79.4,73.9,0,2,3,0,2,0,65.6,57.7,77.3,6.1,1,0,61.8,Near-Ready,QA Specialist
+STU1689,CSE,7.93,86.8,89.3,3,4,4,3,0,0,54.5,53.5,76.4,5.7,0,0,40.5,Needs Training,Cloud/DevOps Engineer
+STU1690,CSE,7.48,77.6,73.2,0,4,3,6,1,0,81.9,44.6,52.4,5.4,3,0,66.6,Near-Ready,Data Analyst
+STU1691,ISE,8.24,80.7,81.2,0,1,4,1,1,1,66.8,56.6,92.7,6.9,2,0,67.1,Near-Ready,QA Specialist
+STU1692,ISE,8.75,82.3,71.4,1,4,5,1,1,0,61.6,51.5,79.0,5.0,0,1,62.9,Near-Ready,Cloud/DevOps Engineer
+STU1693,CSE,8.0,74.0,84.8,0,0,5,0,1,0,59.8,90.8,47.3,6.7,1,0,56.8,Near-Ready,QA Specialist
+STU1694,CSE,7.51,87.9,84.2,0,3,2,2,1,0,80.4,37.7,79.8,5.7,0,1,64.9,Near-Ready,Data Analyst
+STU1695,ECE,6.32,77.9,94.6,2,3,5,2,1,1,61.1,67.1,79.5,5.8,4,1,34.6,Needs Training,Cloud/DevOps Engineer
+STU1696,CSE,6.54,80.2,76.4,0,2,3,4,1,0,80.4,91.6,87.0,6.8,1,0,74.9,Near-Ready,Full-Stack Developer
+STU1697,ISE,7.23,74.0,84.0,1,3,5,3,0,1,57.9,73.9,62.5,5.8,0,1,60.1,Near-Ready,Full-Stack Developer
+STU1698,CSE,6.95,61.5,78.9,2,1,3,3,2,1,75.8,39.8,80.0,8.4,0,0,56.8,Near-Ready,Data Analyst
+STU1699,ISE,7.33,80.5,89.7,0,4,6,0,0,2,68.1,32.2,67.2,6.3,0,0,42.9,Needs Training,Cloud/DevOps Engineer
+STU1700,ISE,7.55,100.0,71.5,0,3,1,2,1,0,50.7,64.9,63.3,8.1,0,0,60.1,Near-Ready,Cloud/DevOps Engineer
+STU1701,CSE,7.98,88.3,84.7,0,0,1,1,1,0,63.7,62.7,59.6,5.4,1,0,53.3,Near-Ready,QA Specialist
+STU1702,CSE,7.44,81.8,76.2,1,2,4,1,0,0,32.1,82.2,47.2,5.3,0,1,39.6,Needs Training,QA Specialist
+STU1703,CSE,7.94,79.9,77.4,0,1,3,7,0,0,53.8,69.9,76.5,4.0,1,0,60.2,Near-Ready,Full-Stack Developer
+STU1704,CSE,7.56,82.2,78.8,1,0,7,5,1,0,41.3,51.3,66.7,5.8,1,0,48.1,Needs Training,QA Specialist
+STU1705,CIVIL,5.72,86.4,80.3,3,3,2,1,0,1,95.0,50.1,37.2,6.2,5,1,25.0,Needs Training,Data Analyst
+STU1706,CSE,6.65,72.6,77.0,1,1,1,1,2,0,41.5,36.5,70.9,6.6,3,0,47.8,Needs Training,QA Specialist
+STU1707,MECH,7.37,90.9,79.9,3,1,2,2,1,0,100.0,62.3,83.9,7.5,1,0,49.7,Needs Training,Data Analyst
+STU1708,CSE,6.41,87.7,92.2,0,1,3,1,1,0,72.7,34.7,54.3,7.4,2,0,41.2,Needs Training,Data Analyst
+STU1709,ECE,8.04,87.7,86.9,0,4,2,4,1,1,57.2,76.4,61.4,8.2,0,1,86.5,Ready,Full-Stack Developer
+STU1710,ECE,8.88,85.5,85.8,0,3,3,3,1,1,77.1,70.6,75.3,5.2,1,1,74.9,Near-Ready,Full-Stack Developer
+STU1711,ISE,8.6,82.2,73.9,0,0,3,3,0,0,55.3,70.0,39.3,6.5,0,0,47.9,Needs Training,Full-Stack Developer
+STU1712,ISE,7.31,87.4,70.0,0,1,1,3,0,0,43.9,36.2,63.6,5.0,0,0,32.8,Needs Training,QA Specialist
+STU1713,ISE,8.84,86.7,86.6,1,4,4,0,0,1,66.2,57.3,74.2,7.1,0,0,52.4,Near-Ready,Cloud/DevOps Engineer
+STU1714,CSE,7.63,79.2,85.9,0,2,4,3,0,0,75.5,53.0,63.3,9.2,1,0,62.6,Near-Ready,Data Analyst
+STU1715,CIVIL,7.2,77.4,91.3,0,1,4,3,1,0,84.2,61.9,54.4,4.7,3,1,52.9,Near-Ready,Data Analyst
+STU1716,MECH,6.95,82.8,72.6,0,2,3,1,0,1,72.5,69.5,55.0,7.5,1,0,35.0,Needs Training,Data Analyst
+STU1717,CIVIL,7.23,94.4,75.9,0,1,2,5,1,0,57.1,50.8,50.7,8.1,3,0,54.3,Near-Ready,QA Specialist
+STU1718,CSE,7.15,72.1,63.2,1,3,2,3,1,0,85.8,51.4,62.4,5.2,0,1,53.7,Near-Ready,Data Analyst
+STU1719,ECE,7.65,70.3,74.5,0,3,2,3,0,2,82.4,72.2,82.7,7.2,0,1,79.6,Ready,Full-Stack Developer
+STU1720,CIVIL,7.64,83.3,87.0,0,6,1,2,0,1,69.0,39.7,98.3,6.0,1,0,55.5,Near-Ready,Cloud/DevOps Engineer
+STU1721,CSE,7.5,82.4,73.8,2,1,4,1,0,0,83.2,46.6,70.4,6.3,0,0,32.2,Needs Training,Data Analyst
+STU1722,CSE,7.89,83.4,83.8,0,3,2,3,1,2,97.8,60.1,79.2,5.9,1,0,81.9,Ready,Data Analyst
+STU1723,ECE,8.57,84.0,76.3,0,1,4,3,2,0,56.8,76.2,58.7,6.2,2,0,66.9,Near-Ready,Full-Stack Developer
+STU1724,ISE,8.35,80.2,80.9,1,4,2,2,1,1,51.5,42.6,44.9,8.2,0,0,54.8,Near-Ready,Cloud/DevOps Engineer
+STU1725,MECH,6.16,93.9,67.7,0,2,7,5,1,1,56.4,92.2,92.2,6.4,0,0,56.9,Near-Ready,Full-Stack Developer
+STU1726,CSE,5.2,69.2,78.8,1,3,5,2,0,0,44.8,35.7,62.9,5.6,0,1,27.8,Needs Training,Cloud/DevOps Engineer
+STU1727,ECE,8.34,75.4,51.1,0,1,3,2,1,0,73.9,87.9,78.6,6.6,0,1,79.4,Ready,Data Analyst
+STU1728,CSE,6.27,81.2,76.3,1,2,1,4,0,0,40.9,81.6,71.9,3.3,0,0,35.4,Needs Training,Full-Stack Developer
+STU1729,CSE,7.3,68.9,63.3,0,2,4,1,1,0,84.0,34.3,81.9,5.3,1,0,50.7,Near-Ready,Data Analyst
+STU1730,CSE,6.45,80.6,88.9,1,2,1,3,2,0,54.9,30.6,81.4,8.4,3,1,59.7,Near-Ready,QA Specialist
+STU1731,MECH,5.88,95.3,85.0,1,1,2,2,2,2,85.4,73.0,73.3,6.3,0,1,50.9,Near-Ready,Data Analyst
+STU1732,ECE,7.99,82.2,82.2,0,4,2,3,1,0,26.6,53.2,74.7,5.8,1,1,51.4,Near-Ready,Cloud/DevOps Engineer
+STU1733,ISE,8.18,83.8,91.7,0,1,4,3,1,0,59.2,41.9,84.6,6.8,0,0,51.1,Near-Ready,QA Specialist
+STU1734,ISE,6.98,71.9,69.5,1,1,5,2,2,0,45.6,92.6,65.1,7.6,1,0,69.4,Near-Ready,QA Specialist
+STU1735,MECH,5.17,77.1,93.7,0,2,2,3,1,0,85.3,38.5,88.7,8.5,0,1,46.0,Needs Training,Data Analyst
+STU1736,ISE,7.01,79.0,86.4,0,2,2,2,0,0,90.2,46.9,61.5,5.8,2,0,44.0,Needs Training,Data Analyst
+STU1737,MECH,7.85,79.5,75.9,2,5,2,2,1,0,29.8,49.0,70.9,5.9,0,0,34.7,Needs Training,Cloud/DevOps Engineer
+STU1738,ISE,6.17,92.3,88.2,1,0,3,4,1,0,78.0,10.0,77.6,6.2,2,0,27.8,Needs Training,Data Analyst
+STU1739,ISE,7.67,86.5,68.0,1,0,4,3,2,0,81.0,61.6,50.5,8.0,2,1,63.2,Near-Ready,Data Analyst
+STU1740,ISE,7.49,73.1,70.6,1,2,1,4,2,1,69.9,43.6,86.6,6.6,2,0,65.5,Near-Ready,QA Specialist
+STU1741,CSE,8.02,84.0,72.5,0,1,4,6,0,4,73.8,74.6,75.7,9.7,1,1,98.0,Ready,Full-Stack Developer
+STU1742,ECE,7.61,86.0,73.2,0,4,5,3,1,0,72.7,76.9,100.0,6.3,2,0,74.5,Near-Ready,Full-Stack Developer
+STU1743,ISE,6.62,91.1,68.5,3,4,1,3,2,0,78.0,64.2,95.0,9.1,2,1,59.2,Near-Ready,Data Analyst
+STU1744,CSE,8.58,94.6,89.0,0,2,2,0,2,3,48.6,64.4,69.9,5.2,0,0,76.8,Ready,QA Specialist
+STU1745,MECH,7.36,73.9,75.7,3,1,3,5,1,1,83.0,62.9,91.4,4.4,0,0,35.1,Needs Training,Data Analyst
+STU1746,ISE,7.48,75.5,81.2,0,1,1,2,1,0,68.1,47.4,80.2,6.3,3,1,51.9,Near-Ready,QA Specialist
+STU1747,ISE,6.66,71.9,72.9,0,4,3,1,1,1,67.2,48.9,72.8,8.2,1,1,63.3,Near-Ready,Cloud/DevOps Engineer
+STU1748,CIVIL,7.1,80.1,61.6,3,1,4,4,1,1,73.5,83.8,50.1,5.8,0,1,35.2,Needs Training,Full-Stack Developer
+STU1749,ECE,6.7,85.7,80.4,0,8,4,4,1,1,45.9,73.2,52.9,5.6,1,0,70.6,Near-Ready,Full-Stack Developer
+STU1750,CSE,7.34,89.9,60.8,0,0,3,3,1,3,41.7,63.7,70.1,8.0,2,0,71.8,Near-Ready,QA Specialist
+STU1751,CIVIL,9.04,81.4,77.4,2,1,5,4,1,1,63.2,70.8,64.1,7.6,1,0,44.9,Needs Training,Full-Stack Developer
+STU1752,ECE,6.27,79.4,65.7,0,3,1,1,0,0,88.2,58.9,72.7,5.3,3,0,43.7,Needs Training,Data Analyst
+STU1753,CSE,6.05,83.2,95.9,1,1,4,4,0,0,47.2,63.3,86.5,5.2,1,1,35.5,Needs Training,QA Specialist
+STU1754,CSE,8.82,75.3,86.2,0,3,2,1,1,1,67.6,70.7,80.4,7.7,0,0,71.7,Near-Ready,Cloud/DevOps Engineer
+STU1755,ECE,7.31,98.7,79.0,0,2,1,5,1,1,54.2,22.7,61.6,4.1,2,0,48.1,Needs Training,QA Specialist
+STU1756,ECE,6.9,69.1,89.4,0,2,4,0,1,0,52.2,76.3,81.1,8.1,0,0,50.2,Near-Ready,QA Specialist
+STU1757,ISE,8.44,83.5,70.4,3,1,3,2,1,1,72.5,75.0,59.0,7.5,1,0,51.5,Near-Ready,Data Analyst
+STU1758,MECH,6.95,98.2,82.9,0,2,2,2,1,1,76.4,45.9,56.3,3.1,2,1,43.4,Needs Training,Data Analyst
+STU1759,ECE,9.14,82.1,79.8,3,0,2,1,0,0,53.2,82.4,74.6,6.5,3,0,29.1,Needs Training,QA Specialist
+STU1760,CSE,8.11,80.5,80.4,2,1,1,4,0,0,85.8,20.1,60.2,3.5,1,0,27.2,Needs Training,Data Analyst
+STU1761,CSE,7.06,79.1,89.5,0,0,2,1,1,0,71.3,66.4,62.3,4.7,0,1,50.4,Near-Ready,Data Analyst
+STU1762,CSE,9.44,80.6,84.6,0,5,4,4,2,0,61.4,60.7,81.9,5.7,0,0,98.0,Ready,Cloud/DevOps Engineer
+STU1763,ECE,6.95,93.0,80.6,2,4,4,2,1,0,70.2,54.4,77.9,4.6,2,0,49.1,Needs Training,Data Analyst
+STU1764,CSE,8.17,64.3,63.1,2,3,6,1,0,0,95.5,60.3,65.5,9.8,1,0,63.5,Near-Ready,Data Analyst
+STU1765,ISE,7.77,94.3,69.4,2,1,1,1,1,0,76.3,70.5,50.5,7.8,0,0,44.8,Needs Training,Data Analyst
+STU1766,ECE,8.67,70.6,76.9,1,2,4,3,0,0,54.5,27.5,61.2,8.6,2,0,42.1,Needs Training,QA Specialist
+STU1767,MECH,8.91,79.9,78.8,0,1,1,2,0,1,64.7,78.0,93.3,6.3,0,0,53.3,Near-Ready,QA Specialist
+STU1768,CSE,7.53,78.6,67.8,0,4,2,0,2,1,67.0,52.6,81.6,6.5,3,0,72.5,Near-Ready,Cloud/DevOps Engineer
+STU1769,MECH,6.82,86.7,99.7,0,1,2,3,1,1,75.0,78.3,87.1,8.9,3,0,63.7,Near-Ready,Full-Stack Developer
+STU1770,CSE,7.91,69.2,91.6,0,0,2,1,1,0,68.6,71.6,73.1,7.2,0,0,52.8,Near-Ready,QA Specialist
+STU1771,MECH,6.89,85.7,83.4,0,3,1,0,1,1,93.4,52.2,65.8,7.4,1,0,49.5,Needs Training,Data Analyst
+STU1772,CSE,9.31,98.2,78.6,1,1,3,6,1,2,61.6,58.6,80.9,5.1,1,1,89.0,Ready,QA Specialist
+STU1773,ISE,7.62,71.1,76.1,0,3,5,2,0,1,39.1,59.6,85.4,5.1,0,0,50.4,Near-Ready,Cloud/DevOps Engineer
+STU1774,ECE,7.17,83.5,69.4,0,0,1,5,0,0,68.2,88.9,64.2,6.9,1,1,51.9,Near-Ready,Full-Stack Developer
+STU1775,CSE,7.67,76.7,78.7,0,2,2,2,2,0,58.4,39.5,61.4,7.1,2,0,65.2,Near-Ready,QA Specialist
+STU1776,CSE,6.29,85.4,80.3,3,2,5,4,1,1,42.4,52.1,51.7,5.0,1,0,22.5,Needs Training,QA Specialist
+STU1777,ECE,6.63,82.2,66.8,1,1,2,1,0,1,54.4,31.5,61.1,7.0,1,0,16.2,Needs Training,QA Specialist
+STU1778,ECE,8.58,76.9,81.0,1,3,2,3,1,0,59.6,62.2,78.0,4.7,0,1,63.7,Near-Ready,Cloud/DevOps Engineer
+STU1779,ECE,6.91,85.9,76.6,0,3,4,1,2,1,82.1,48.8,62.8,6.5,0,0,62.4,Near-Ready,Data Analyst
+STU1780,ECE,6.56,96.4,60.8,1,1,2,0,0,1,42.8,51.0,81.2,4.3,0,0,23.6,Needs Training,QA Specialist
+STU1781,ISE,7.98,80.5,70.3,0,1,2,2,0,0,70.2,86.7,93.6,8.5,4,1,81.7,Ready,Data Analyst
+STU1782,CSE,8.57,87.8,74.3,0,3,3,1,1,0,98.3,45.2,70.3,6.0,0,1,77.0,Ready,Data Analyst
+STU1783,CSE,8.15,71.7,95.0,0,1,4,1,1,1,62.4,57.1,69.8,5.5,0,0,60.0,Near-Ready,QA Specialist
+STU1784,CSE,8.4,74.3,83.0,0,0,4,3,0,0,61.9,51.7,76.6,4.8,0,1,50.7,Near-Ready,QA Specialist
+STU1785,CIVIL,6.82,85.8,66.0,0,1,4,1,2,0,75.8,52.9,63.1,4.6,1,1,36.6,Needs Training,Data Analyst
+STU1786,ISE,6.22,93.9,82.4,3,3,5,3,1,0,72.8,100.0,62.2,7.2,1,0,55.9,Near-Ready,Full-Stack Developer
+STU1787,ISE,8.85,84.8,64.1,3,4,2,1,0,0,86.3,28.8,62.6,8.0,0,0,45.1,Needs Training,Data Analyst
+STU1788,ISE,7.21,79.5,87.7,0,2,1,4,1,0,62.5,71.6,56.3,7.9,0,0,62.3,Near-Ready,Full-Stack Developer
+STU1789,CIVIL,7.27,82.0,73.8,0,0,3,3,0,1,75.5,100.0,80.8,8.6,0,0,51.9,Near-Ready,Full-Stack Developer
+STU1790,CSE,8.7,72.0,77.2,1,2,3,5,1,1,75.8,79.4,64.0,9.1,1,1,97.0,Ready,Full-Stack Developer
+STU1791,ISE,8.0,86.8,89.9,2,1,2,5,0,0,60.0,60.8,83.3,7.9,1,0,52.8,Near-Ready,QA Specialist
+STU1792,ISE,7.91,89.1,66.4,3,3,3,1,0,0,63.3,38.9,76.4,5.7,0,0,16.8,Needs Training,Cloud/DevOps Engineer
+STU1793,ECE,9.45,78.4,65.4,2,2,5,3,0,1,64.8,83.5,69.7,6.8,2,1,62.8,Near-Ready,Full-Stack Developer
+STU1794,CSE,6.92,78.2,72.7,0,2,1,2,2,0,46.4,76.9,79.7,3.1,1,0,59.3,Near-Ready,QA Specialist
+STU1795,MECH,8.34,84.1,87.3,2,2,2,2,1,0,59.2,32.5,58.7,7.5,0,1,39.0,Needs Training,QA Specialist
+STU1796,CIVIL,7.55,78.5,64.3,1,0,4,5,0,1,87.4,54.2,60.6,6.7,2,1,47.3,Needs Training,Data Analyst
+STU1797,ISE,7.74,81.5,52.5,0,3,2,5,0,2,80.6,38.3,78.6,8.9,0,1,81.4,Ready,Data Analyst
+STU1798,ECE,8.88,98.8,73.9,0,2,1,2,1,0,56.3,10.0,43.7,5.4,1,1,37.7,Needs Training,QA Specialist
+STU1799,CIVIL,7.96,80.0,83.0,0,0,5,0,1,0,64.8,37.9,70.2,7.3,0,0,24.9,Needs Training,QA Specialist
