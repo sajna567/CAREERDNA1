@@ -102,15 +102,6 @@ CareerDNA - Copy/
 └── requirements.txt
 ```
 
-## Screenshots
-
-[Add student view and TPO dashboard screenshots]
-
-## What's next
-
-- Unique, hashed passwords per student
-- [Your next improvement]
-
 ## About me
 
 Built by Sajna, a final-year Information Science and Engineering student in Mangaluru, working on machine learning and intelligent applications.
